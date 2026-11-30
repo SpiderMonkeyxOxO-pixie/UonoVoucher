@@ -3609,6 +3609,63 @@ export const games: Game[] = [
     "featured": true,
     "downloadUrl": "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
     "sortOrder": -1
+  },
+  {
+    "id": "game-ind-bingo",
+    "slug": "ind-bingo",
+    "name": "IND Bingo",
+    "category": "multiplayer",
+    "image": "/games/ind-bingo.webp",
+    "summary": "IND Bingo is a bingo-format title on the Yono network; no promo code has been confirmed for it yet.",
+    "description": [
+      "IND Bingo is a real, listed title on the Yono network, with its own external listing at allyonostore.com/ind-bingo/. No promo code has been independently verified for it as of this review. This is IND Bingo's first entry on UonoVoucher.",
+      "IND Bingo is a separate app from Ind Bingo Rummy, another title in the same catalogue with its own listing page and icon. The two share part of a name but are not the same app, and nothing confirmed for one carries over to the other."
+    ],
+    "formatNotes": [
+      "Bingo-format titles in this catalogue are generally built around matching called numbers against a ticket, a different mechanic from the card-meld rummy titles tracked elsewhere here.",
+      "IND Bingo's own ticket format and win conditions haven't been documented here yet. Treat the line above as a category-level description, not a confirmed spec for this app."
+    ],
+    "accessNotes": [
+      "The Download button on this page leads to IND Bingo's listing on allyonostore.com, the Yono network's own app catalogue, not a page hosted by UonoVoucher. Check the permissions it requests before installing, as with any title tracked here."
+    ],
+    "promoExplanation": [
+      "No promo code is on file for IND Bingo. This is a new entry with no review history, so there's nothing from a past check to report either — the status is simply unconfirmed from the start, not a code that worked once and has since gone stale."
+    ],
+    "reviewNotes": [
+      "This entry for IND Bingo was first published on 30 Nov 2026. It carries no prior review history; this page will be updated once a promo code or voucher status is reported and checked."
+    ],
+    "safetyNotes": [
+      "This page reflects our own independent review of IND Bingo and can change as new reports come in. Because the download is served by a third party, reviewing its requested permissions before installing is worth doing. We label unverified information clearly rather than presenting it as confirmed."
+    ],
+    "faqs": [
+      {
+        "question": "Is IND Bingo currently available?",
+        "answer": "Yes — the Download button on this page links out to IND Bingo's external listing on allyonostore.com."
+      },
+      {
+        "question": "Does IND Bingo have a promo code?",
+        "answer": "No promo code has been independently verified for IND Bingo. This page will be updated once one is reported and checked."
+      },
+      {
+        "question": "What kind of game is IND Bingo?",
+        "answer": "A bingo-format title on the Yono network. Its specific ticket format and round structure haven't been documented here in detail yet."
+      },
+      {
+        "question": "Where does IND Bingo's Download button lead?",
+        "answer": "To IND Bingo's own listing on allyonostore.com, the Yono network's app catalogue — not a page hosted by UonoVoucher."
+      },
+      {
+        "question": "How can I report outdated information on IND Bingo?",
+        "answer": "Use our Contact page to flag anything that looks wrong on IND Bingo's page — see our Corrections Policy for what happens next."
+      }
+    ],
+    "metaTitle": "IND Bingo — Promo Codes, Vouchers & Status",
+    "metaDescription": "IND Bingo promo-code status, voucher records and review dates — independently tracked by UonoVoucher.",
+    "publishedAt": "2026-11-30",
+    "reviewedAt": "2026-11-30",
+    "downloadUrl": "https://allyonostore.com/ind-bingo/",
+    "codeStatus": "none",
+    "featured": false
   }
 ];
 
