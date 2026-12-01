@@ -3666,6 +3666,62 @@ export const games: Game[] = [
     "downloadUrl": "https://allyonostore.com/ind-bingo/",
     "codeStatus": "none",
     "featured": false
+  },
+  {
+    "id": "game-spin-dost",
+    "slug": "spin-dost",
+    "name": "Spin Dost",
+    "category": "slots",
+    "image": "/games/spin-dost.webp",
+    "summary": "Spin Dost is a spin-format title that launched on 1 Dec 2026, listed under Slots in line with its reel-and-spin promotional format.",
+    "description": [
+      "Spin Dost is a real, listed title on the Yono network that launched on 1 December 2026, with its own download link now live. It's classified under Slots here based on its reel-and-spin promotional format — the same basis used for Spin Crush, Spin Gold, Spin 101 and Spin Winner in this catalogue — rather than a confirmed breakdown of its own game mechanics. This is Spin Dost's first entry on UonoVoucher, and no promo code has been independently verified for it yet."
+    ],
+    "formatNotes": [
+      "Slots-format titles in this catalogue are generally centred on randomised reel spins, with the appeal typically being a quick, repeatable round structure.",
+      "Spin Dost's own reel mechanics and bonus-round structure haven't been documented here yet — its Slots classification reflects its promotional presentation (the gold-and-green marquee styling and poker-chip spade icon used in its own branding), not a confirmed gameplay spec."
+    ],
+    "accessNotes": [
+      "The Download button on this page leads to Spin Dost's own listing in a new tab. Review the permissions it requests there before installing, as with any title tracked here."
+    ],
+    "promoExplanation": [
+      "No promo code is on file for Spin Dost. This is a new entry published at launch, so there's no prior review history either — the status is unconfirmed from the start, not a code that worked once and has since gone stale."
+    ],
+    "reviewNotes": [
+      "This entry for Spin Dost was first published on 1 December 2026, the day it launched. It carries no prior review history; this page will be updated once a promo code or voucher status is reported and checked."
+    ],
+    "safetyNotes": [
+      "This page reflects our own independent review of Spin Dost and can change as new reports come in. Because the download is served by a third party, reviewing its requested permissions before installing is worth doing. We label unverified information clearly rather than presenting it as confirmed."
+    ],
+    "faqs": [
+      {
+        "question": "Is Spin Dost currently available?",
+        "answer": "Yes — Spin Dost launched on 1 December 2026, and the Download button on this page links out to its external listing."
+      },
+      {
+        "question": "Does Spin Dost have a promo code?",
+        "answer": "No promo code has been independently verified for Spin Dost yet. This page will be updated once one is reported and checked."
+      },
+      {
+        "question": "What kind of game is Spin Dost?",
+        "answer": "It's listed under Slots here, based on its reel-and-spin promotional presentation (marquee styling and poker-chip spade icon) rather than a confirmed breakdown of its mechanics."
+      },
+      {
+        "question": "Where does Spin Dost's Download button lead?",
+        "answer": "To Spin Dost's own external listing, controlled by that game's operator, not by us."
+      },
+      {
+        "question": "How can I report outdated information on Spin Dost?",
+        "answer": "Use our Contact page to flag anything that looks wrong on Spin Dost's page — see our Corrections Policy for what happens next."
+      }
+    ],
+    "metaTitle": "Spin Dost — Promo Codes, Vouchers & Status",
+    "metaDescription": "Spin Dost launched 1 Dec 2026. Promo-code status and review dates — independently tracked by UonoVoucher.",
+    "publishedAt": "2026-12-01",
+    "reviewedAt": "2026-12-01",
+    "downloadUrl": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    "codeStatus": "none",
+    "featured": false
   }
 ];
 
