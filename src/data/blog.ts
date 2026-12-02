@@ -2988,8 +2988,8 @@ const allBlogPosts: BlogPost[] = [
   {
     id: 'blog-yono-rummy-promo-code-today-status',
     slug: 'yono-rummy-promo-code-today-status',
-    title: `Yono Rummy Promo Code Today: Current Status and How to Check`,
-    metaTitle: `Yono Rummy Promo Code Today: Status & How to Check`,
+    title: `Yono Rummy Promo Code: Current Status and How to Check`,
+    metaTitle: `Yono Rummy Promo Code: Status & How to Check`,
     metaDescription: `Looking for a Yono Rummy promo code today? See the current status, why none is listed and how to check any code safely. Informational, 18+ only.`,
     excerpt: `No verified Yono Rummy promo code is on record. See the current status and a simple method for checking any code before you trust it.`,
     category: 'Promo-Code Updates',
@@ -4424,8 +4424,8 @@ const allBlogPosts: BlogPost[] = [
   {
     id: 'blog-ind-club-promo-code-today-status',
     slug: 'ind-club-promo-code-today-status',
-    title: `Ind Club Promo Code: Today's Status`,
-    metaTitle: `Ind Club Promo Code: Today's Status`,
+    title: `Ind Club Promo Code: Status`,
+    metaTitle: `Ind Club Promo Code: Status`,
     metaDescription: `Searching for an Ind Club promo code? There's no one fixed code. Here's how to check today's real status and spot fake codes before you trust one.`,
     excerpt: `There's no fixed Ind Club promo code that works forever. See how UonoVoucher checks today's real status and what to verify before trusting any code.`,
     category: 'Promo-Code Updates',
@@ -4881,8 +4881,8 @@ const allBlogPosts: BlogPost[] = [
   {
     id: 'blog-vip-rummy-promo-code-today-status',
     slug: 'vip-rummy-promo-code-today-status',
-    title: `VIP Rummy Promo Code Today: Launch Status`,
-    metaTitle: `VIP Rummy Promo Code Today: Launch Status`,
+    title: `VIP Rummy Promo Code: Launch Status`,
+    metaTitle: `VIP Rummy Promo Code: Launch Status`,
     metaDescription: `VIP Rummy launches 20 October 2026. No promo code has been confirmed yet — tracked and updated here as soon as one is verified.`,
     excerpt: `VIP Rummy launches 20 October 2026. No promo code has been confirmed yet — this page is updated the moment one is verified.`,
     category: 'Promo-Code Updates',
