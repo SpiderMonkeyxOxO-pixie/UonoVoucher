@@ -4913,7 +4913,7 @@ const allBlogPosts: BlogPost[] = [
     id: 'blog-max-rummy-promo-code-status',
     slug: 'max-rummy-promo-code-status',
     title: `Max Rummy Promo Code: Current Status`,
-    metaTitle: `Max Rummy Promo Code Status: Is MAXRU7733 Still Working?`,
+    metaTitle: `Max Rummy Promo Code: Current Status & Eligibility`,
     metaDescription: `Check the current Max Rummy promo code status. MAXRU7733 was checked on 30 June 2026 but hasn't been re-verified since — here's what that means.`,
     excerpt: `The Max Rummy promo code MAXRU7733 was checked and confirmed on 30 June 2026. That check is now several months old — here's why it's due for re-verification.`,
     category: 'Promo-Code Updates',
