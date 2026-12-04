@@ -8,7 +8,7 @@ export function GameCard({ game }: { game: Game }) {
   return (
     <article className="card game-card">
       <div className="game-card-media">
-        <img src={game.image} alt="" loading="lazy" width={84} height={84} />
+        <img src={game.image} alt={`${game.name} app icon`} loading="lazy" width={84} height={84} />
       </div>
       <div className="game-card-body">
         <div className="game-card-top">

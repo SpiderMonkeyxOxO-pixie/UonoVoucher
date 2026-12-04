@@ -17,11 +17,11 @@ export function GameHero({ game }: GameHeroProps) {
       <div className="container game-hero-grid">
         <div className="game-hero-main">
           <div className="game-hero-icon">
-            <img src={game.image} alt="" width={84} height={84} />
+            <img src={game.image} alt={`${game.name} app icon`} width={84} height={84} />
           </div>
           <div className="game-hero-text">
             <span className="eyebrow">{CATEGORY_LABELS[game.category]}</span>
-            <h1>{game.name}</h1>
+            <h1>{game.name} Promo Code</h1>
             <p className="game-hero-summary">{game.summary}</p>
             <div className="game-hero-badges">
               <span className="game-hero-reviewed">
