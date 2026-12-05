@@ -6730,6 +6730,41 @@ const allBlogPosts: BlogPost[] = [
       { question: `Where can I see the live, current Yono Slots status?`, answer: `The [promo-codes tracker](/promo-codes/) holds the up-to-date record, re-checked on a recurring schedule.` },
     ],
   },
+  {
+    id: 'blog-ind-bingo-promo-code-today-status',
+    slug: 'ind-bingo-promo-code-today-status',
+    title: `IND Bingo Promo Code: Current Status`,
+    metaTitle: `IND Bingo Promo Code: Current Status`,
+    metaDescription: `Looking for an IND Bingo promo code? None is on file yet on UonoVoucher — see the honestly-tracked status and what that does (and doesn't) mean.`,
+    excerpt: `IND Bingo doesn't have a promo code on file — not an expired one, just none reported yet. Here's the real status and what to check before trusting a code elsewhere.`,
+    category: 'Promo-Code Updates',
+    publishedAt: '2026-12-05',
+    image: '/s-blog/ind-bingo-promo-code-today-status.webp',
+    content: [
+      { type: 'paragraph', text: `[IND Bingo](/uono-games/ind-bingo) has no promo code on file. That's a different situation from a code going stale: this is a new listing with no prior review history at all, first published on 30 November 2026, and its status has read "no code on record" since that first review.` },
+      { type: 'paragraph', text: `The distinction matters for how the status badge behaves over time. Most of this tracker's records carry a status, such as checked, reported, active, or limited, that claims a code was verified as of a specific date. That claim automatically falls back to unconfirmed once the last-checked date passes 30 days. IND Bingo's record makes no such claim in the first place, so its badge will keep reading "no code on record" whether you look today or months from now — not because nothing has changed, but because there's nothing to go stale.` },
+
+      { type: 'heading', level: 2, text: `How to check the current status` },
+      { type: 'paragraph', text: `Our [promo-codes page](/promo-codes/) lists every game with a reported code, re-checked across morning, afternoon, and evening windows. IND Bingo doesn't have an entry there yet, because no code has been submitted for it to review. It's also worth keeping IND Bingo separate from Ind Bingo Rummy, a different title in the same catalogue that happens to share part of its name — nothing confirmed for one carries over to the other, so a code circulating for one shouldn't be assumed to apply to both.` },
+
+      { type: 'heading', level: 2, text: `Red flags to check before trusting a code you find elsewhere` },
+      { type: 'list', items: [
+        `A specific code for a game with none on file. If IND Bingo has no confirmed code here, treat any "exclusive" code shared elsewhere with extra skepticism.`,
+        `No source or date attached. A code with no indication of where it came from or when it was checked can't be distinguished from something invented.`,
+        `Requests for sensitive info. No legitimate code requires your password, OTP, or banking PIN to "activate."`,
+        `Countdown pressure. Artificial urgency is a common tactic to short-circuit verification, not a sign a code is real.`,
+      ] },
+
+      { type: 'paragraph', text: `**18+ note:** IND Bingo is intended for users 18 and older. A promo code is a minor incentive, not a reason to deposit more than planned.` },
+    ],
+    faqs: [
+      { question: `Does IND Bingo have a promo code?`, answer: `No. No code has been independently verified for IND Bingo as of this review — the status has read "no code on record" since this listing was first published on 30 November 2026.` },
+      { question: `Is "no code on record" the same as an expired code?`, answer: `No. An expired code was once reported and has since lapsed. IND Bingo's record has never had a reported code to begin with, so there's nothing from a past check to report.` },
+      { question: `Is IND Bingo the same game as Ind Bingo Rummy?`, answer: `No — they're separate apps in the same catalogue that happen to share part of a name. Nothing confirmed for one carries over to the other.` },
+      { question: `Where does IND Bingo's Download button lead?`, answer: `To IND Bingo's own listing on allyonostore.com, the Yono network's app catalogue — not a page hosted by UonoVoucher.` },
+      { question: `Where can I check for an updated IND Bingo promo-code status?`, answer: `The [promo-codes tracker](/promo-codes/) will add an entry for IND Bingo once a code is reported and reviewed.` },
+    ],
+  },
 ];
 
 // Scheduled posts stay hidden (list page, detail page, HTML sitemap) until 07:00 IST on their publishedAt date.
