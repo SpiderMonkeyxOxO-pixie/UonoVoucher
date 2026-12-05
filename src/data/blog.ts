@@ -4509,8 +4509,8 @@ const allBlogPosts: BlogPost[] = [
   {
     id: 'blog-bingo-101-promo-code-today-status',
     slug: 'bingo-101-promo-code-today-status',
-    title: `Bingo 101 Promo Code: Today's Status`,
-    metaTitle: `Bingo 101 Promo Code: Today's Status`,
+    title: `Bingo 101 Promo Code: Current Status`,
+    metaTitle: `Bingo 101 Promo Code: Current Status`,
     metaDescription: `No permanent Bingo 101 promo code exists. Check today's honestly-tracked status on UonoVoucher and learn the red flags before trusting any code.`,
     excerpt: `There's no fixed, always-on Bingo 101 promo code. See today's honestly-checked status and the red flags to watch for before trusting any code elsewhere.`,
     category: 'Promo-Code Updates',
@@ -6662,6 +6662,72 @@ const allBlogPosts: BlogPost[] = [
       { question: `Which other Jaiho games currently have a usable code?`, answer: `Only Jaiho Slot, also marked "Checked" as of 5 July 2026. Jaiho Arcade's code has expired, Jaiho Spin's is unconfirmed, and Jaiho Win and Jaiho Play have no fixed code on file.` },
       { question: `Can I trust this code because it was "Checked" before?`, answer: `A past "Checked" status confirms it worked at that point in time, not that it still works today.` },
       { question: `Where can I see a live, current check instead of this archived one?`, answer: `The [promo-codes tracker](/promo-codes/) holds the live record; this article reflects the most recent dedicated review of Jaiho Rummy specifically.` },
+    ],
+  },
+  {
+    id: 'blog-yono-arcade-promo-code-today-status',
+    slug: 'yono-arcade-promo-code-today-status',
+    title: `Yono Arcade Promo Code: Current Status`,
+    metaTitle: `Yono Arcade Promo Code: Current Status`,
+    metaDescription: `Looking for a Yono Arcade promo code? See the honestly-tracked status on UonoVoucher, including why a code logged months ago no longer counts as current.`,
+    excerpt: `There's a Yono Arcade promo code on file, but it's old enough that it no longer counts as a current confirmation. Here's the real status and what to check before trusting any code elsewhere.`,
+    category: 'Promo-Code Updates',
+    publishedAt: '2026-12-05',
+    content: [
+      { type: 'paragraph', text: `[Yono Arcade](/uono-games/yono-arcade) has a code on file — **YONOA3964** — but it's old enough that it no longer counts as a current confirmation. It was logged on 30 June 2026 from a community submission and last checked on 4 July 2026. Past that point, this tracker stops treating a code as "currently working" just because it once was, which is why the live record now shows it as unconfirmed rather than active.` },
+      { type: 'paragraph', text: `That distinction matters more than it sounds. A lot of code-sharing pages will keep showing the same string indefinitely with no date attached, which makes an old, lapsed report look identical to something checked this week. This page draws that line deliberately instead of blurring it.` },
+
+      { type: 'heading', level: 2, text: `How to check the current status` },
+      { type: 'paragraph', text: `Our [promo-codes page](/promo-codes/) logs what's actually been confirmed for Yono Arcade, re-checked across morning, afternoon, and evening windows. The YONOA3964 code was originally submitted by a reader, not issued directly by the developer, and eligibility was noted as new installs only, subject to in-app terms — both details worth knowing even once a fresher check comes in.` },
+
+      { type: 'heading', level: 2, text: `Red flags to check before trusting a code you find elsewhere` },
+      { type: 'list', items: [
+        `No date attached. If a page shows "the Yono Arcade code" with no indication of when it was checked, you can't tell whether it's this old record or something staler still.`,
+        `"Guaranteed to work" claims. A reader-submitted, unverified-by-developer code is inherently less certain than an officially issued one — treat confident claims about it with proportional skepticism.`,
+        `Requests for sensitive info. No legitimate code requires your password, OTP, or banking PIN to "activate."`,
+        `Countdown pressure. Artificial urgency is a common tactic to short-circuit verification, not a sign the code is more real.`,
+      ] },
+
+      { type: 'paragraph', text: `**18+ note:** Yono Arcade is intended for users 18 and older. A promo code is a minor incentive, not a reason to deposit more than planned.` },
+    ],
+    faqs: [
+      { question: `Is YONOA3964 still a working Yono Arcade promo code?`, answer: `Not confirmed currently. It was submitted by a reader and last checked on 4 July 2026 — old enough that this tracker now labels it unconfirmed rather than active.` },
+      { question: `Was the Yono Arcade code officially issued by the developer?`, answer: `No — it was a reader submission, not something independently confirmed as developer-issued. That's recorded plainly rather than implied either way.` },
+      { question: `Where can I see a current check instead of this archived record?`, answer: `The [promo-codes tracker](/promo-codes/) holds the live, re-checked status for Yono Arcade and every other game on this site.` },
+      { question: `Does Yono Arcade release new codes regularly?`, answer: `There's no confirmed pattern on file. This page will be updated if a new check comes in.` },
+    ],
+  },
+  {
+    id: 'blog-yono-slots-promo-code-today-status',
+    slug: 'yono-slots-promo-code-today-status',
+    title: `Yono Slots Promo Code: Current Status`,
+    metaTitle: `Yono Slots Promo Code: Current Status`,
+    metaDescription: `Looking for a Yono Slots promo code? UonoVoucher's tracked record shows the code on file has expired — see the honest status and how to check for a replacement.`,
+    excerpt: `The Yono Slots promo code on file has expired. Here's the honestly-tracked record and what to check before trusting a code shared elsewhere.`,
+    category: 'Promo-Code Updates',
+    publishedAt: '2026-12-05',
+    content: [
+      { type: 'paragraph', text: `The [Yono Slots](/uono-games/yono-slots) promo code on file, **YONOS6091**, is logged as expired. It was observed in in-app promotional messaging on 16 June 2026, but this tracker's record shows it had already lapsed by 15 June — meaning the window for it had effectively closed around the time it was documented. There's no live, working Yono Slots code on record as of this check.` },
+      { type: 'paragraph', text: `Codes for Yono Slots are released on the platform's own schedule — usually tied to a specific promotion — and expire once that promotion ends. A page showing "the Yono Slots code" without a date attached can't tell you whether you're looking at something current or, as in this case, a code that's already lapsed.` },
+
+      { type: 'heading', level: 2, text: `How to check the current status` },
+      { type: 'paragraph', text: `Our [promo-codes page](/promo-codes/) tracks Yono Slots across morning, afternoon, and evening windows. If a new, working code gets confirmed, it'll replace this expired record. Eligibility for Yono Slots codes is noted as varying by region and app version, which is worth checking even once a new code appears.` },
+
+      { type: 'heading', level: 2, text: `Red flags to check before trusting a code you find elsewhere` },
+      { type: 'list', items: [
+        `No expiry or check date shown. A code with no timestamp could easily be this exact expired record being recirculated as if it were current.`,
+        `"Still works" claims with no source. Anyone can claim a code is live; only an actual, recent check confirms it.`,
+        `Requests for sensitive info. A legitimate code never requires your password, OTP, or banking PIN to "activate."`,
+        `Countdown pressure. "Only valid for the next 30 minutes" is a common pressure tactic, not a sign of legitimacy.`,
+      ] },
+
+      { type: 'paragraph', text: `**18+ note:** Yono Slots is intended for users 18 and older. A promo code is a marketing incentive, not a reason to stake more than you're comfortable losing.` },
+    ],
+    faqs: [
+      { question: `Is YONOS6091 still a working Yono Slots promo code?`, answer: `No. It's logged as expired — the record shows it had already lapsed around the time it was observed on 16 June 2026.` },
+      { question: `Does Yono Slots have a current, working promo code?`, answer: `Not on file as of this check. This page will be updated if a new code is confirmed.` },
+      { question: `Does Yono Slots' promo code eligibility vary?`, answer: `Yes — availability is noted as varying by region and app version, which applies to any future code as well as this expired one.` },
+      { question: `Where can I see the live, current Yono Slots status?`, answer: `The [promo-codes tracker](/promo-codes/) holds the up-to-date record, re-checked on a recurring schedule.` },
     ],
   },
 ];
