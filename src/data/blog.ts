@@ -6480,8 +6480,8 @@ const allBlogPosts: BlogPost[] = [
   {
     id: 'blog-classic-rummy-coupon-codes-every-game-status',
     slug: 'classic-rummy-coupon-codes-every-game-status',
-    title: `Classic Rummy Coupon Codes: Every Game, Today's Status`,
-    metaTitle: `Classic Rummy Coupon Codes — Real Status (4 Games)`,
+    title: `Classic Rummy Coupon Codes: Current Status`,
+    metaTitle: `Classic Rummy Coupon Codes: Current Status`,
     metaDescription: `There's no single "Classic Rummy" app on file here. See the real, current coupon-code status for the 4 draw-and-discard titles we track that use this format.`,
     excerpt: `"Classic rummy" describes a card format, not one named app. Here's the real coupon-code status for the 4 titles we track that are built on it.`,
     category: 'Promo-Code Updates',
