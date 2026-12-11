@@ -37,8 +37,8 @@ export function GamesList() {
   return (
     <>
       <Seo
-        title="All Uono Games"
-        description={`Browse all ${games.length} documented Uono Play games tracked by UonoVoucher, with category filters and search.`}
+        title="All Yono & Uono Games"
+        description={`Browse all ${games.length} documented Yono- and Uono-named games tracked by UonoVoucher, with category filters, promo-code status and search.`}
         path="/uono-games/"
       />
       <StructuredData
@@ -52,7 +52,7 @@ export function GamesList() {
       <div className="page-hero">
         <div className="container">
           <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Uono Games' }]} />
-          <h1>All documented Uono games</h1>
+          <h1>All documented Yono and Uono games</h1>
           <p>
             A structured, searchable list of the {games.length} games UonoVoucher currently tracks, including
             category, review dates, and promo-code status. Read our{' '}
@@ -60,6 +60,10 @@ export function GamesList() {
               Uono games guide
             </Link>{' '}
             to learn about game categories.
+          </p>
+          <p style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>
+            UonoVoucher is an independent informational website and is not affiliated with, sponsored by or
+            endorsed by any officially trademarked "Yono" or YONO-branded application or its owners.
           </p>
         </div>
       </div>
