@@ -1860,10 +1860,10 @@ export const games: Game[] = [
       "We don't control what happens after the Maha Games download link is opened, since that page belongs to the app's own operator."
     ],
     "promoExplanation": [
-      "The promo code on file for Maha Games was directly confirmed by our team as of 20 Jun 2026, which is why it carries a \"Checked\" label."
+      "The promo code on file for Maha Games was directly confirmed by our team as of 13 Dec 2026, which is why it carries a \"Checked\" label."
     ],
     "reviewNotes": [
-      "This entry for Maha Games was first published on 19 Aug 2025 and most recently reviewed on 20 Jun 2026. At that review, it carried a promo-code status of \"checked\" and a voucher status of \"active\"."
+      "This entry for Maha Games was first published on 19 Aug 2025 and most recently reviewed on 13 Dec 2026. At that review, it carried a promo-code status of \"checked\" and a voucher status of \"active\"."
     ],
     "safetyNotes": [
       "This page reflects our own independent review of Maha Games and can change as new reports come in. Because the download is served by a third party, reviewing its requested permissions before installing is worth doing. We label unverified information clearly rather than presenting it as confirmed."
@@ -1893,7 +1893,7 @@ export const games: Game[] = [
     "metaTitle": "Maha Games — Promo Codes, Vouchers & Status",
     "metaDescription": "Maha Games promo-code status, voucher records and review dates — independently tracked by UonoVoucher.",
     "publishedAt": "2025-08-19",
-    "reviewedAt": "2026-06-20",
+    "reviewedAt": "2026-12-13",
     "codeStatus": "checked",
     "featured": false,
     "downloadUrl": "https://mahagames-a.com/?code=J245HMNW4C3&t=1781958855"
