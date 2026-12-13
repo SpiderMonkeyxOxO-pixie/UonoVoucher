@@ -484,8 +484,7 @@ export const games: Game[] = [
     "image": "/games/789-jackpot.webp",
     "summary": "789 Jackpot is a straightforward spin-format title, with each round independent of the last.",
     "description": [
-      "789 Jackpot is a reel-based slot title, where each round comes down to how symbols land across the reels. It follows the same randomised-spin structure common to this format.",
-      "This page was last reviewed on 14 Jul 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "789 Jackpot is a reel-based slot title, where each round comes down to how symbols land across the reels. It follows the same randomised-spin structure common to this format."
     ],
     "formatNotes": [
       "Payline count and reel layout in 789 Jackpot affect how often a spin produces a matching combination, as with most titles in this format.",
@@ -826,8 +825,7 @@ export const games: Game[] = [
     "image": "/games/game-rummy.webp",
     "summary": "Game Rummy sticks to traditional 13-card rummy mechanics, with jokers available to complete runs.",
     "description": [
-      "As a skill-format title, Game Rummy centres on hand management rather than chance. Rounds typically involve drawing, discarding, and racing to complete a valid sequence.",
-      "This page was last reviewed on 4 Jul 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "As a skill-format title, Game Rummy centres on hand management rather than chance. Rounds typically involve drawing, discarding, and racing to complete a valid sequence."
     ],
     "formatNotes": [
       "Table variants of Game Rummy can differ in deal size and joker rules, so the exact structure is worth checking inside the app itself before a round starts.",
@@ -1282,8 +1280,7 @@ export const games: Game[] = [
     "image": "/games/jaiho-777.webp",
     "summary": "Jaiho 777 is built as an arcade-action title, with rounds designed to be quick.",
     "description": [
-      "In Jaiho 777, the format favours fast, action-style rounds over a slower table structure. This is typical of arcade-format titles in this category.",
-      "This page was last reviewed on 10 Jun 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "In Jaiho 777, the format favours fast, action-style rounds over a slower table structure. This is typical of arcade-format titles in this category."
     ],
     "formatNotes": [
       "Input responsiveness matters more on Jaiho 777 than in turn-based titles, since outcomes often hinge on timing rather than planning.",
@@ -1853,8 +1850,7 @@ export const games: Game[] = [
     "image": "/games/maha-games.webp",
     "summary": "Maha Games sticks to traditional 13-card rummy mechanics, with jokers available to complete runs.",
     "description": [
-      "Maha Games is a rummy-format card title built around the classic sequence-and-set structure. Players draw and discard each turn, working toward a valid hand before the table does.",
-      "This page was last reviewed on 20 Jun 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "Maha Games is a rummy-format card title built around the classic sequence-and-set structure. Players draw and discard each turn, working toward a valid hand before the table does."
     ],
     "formatNotes": [
       "Scoring on titles like Maha Games is usually based on unmatched cards left in hand, so trimming high-value cards early tends to matter as much as completing a sequence.",
@@ -2245,8 +2241,7 @@ export const games: Game[] = [
     "image": "/games/ok-rummy.webp",
     "summary": "Ok Rummy keeps to the classic rummy pattern: draw, discard, and race to a valid hand.",
     "description": [
-      "In Ok Rummy, success comes down to how well a hand is organised into sets and sequences. It's a format built on repeated small decisions rather than a single spin or roll.",
-      "This page was last reviewed on 10 Jul 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "In Ok Rummy, success comes down to how well a hand is organised into sets and sequences. It's a format built on repeated small decisions rather than a single spin or roll."
     ],
     "formatNotes": [
       "Deals in Ok Rummy typically use one or two standard decks depending on table size, which affects how often specific cards or sequences become available.",
@@ -2701,8 +2696,7 @@ export const games: Game[] = [
     "image": "/games/slot-spin.webp",
     "summary": "Slot Spin is a spin-format title where each round comes down to reel alignment.",
     "description": [
-      "Slot Spin is a reel-based slot title, where each round comes down to how symbols land across the reels. It follows the same randomised-spin structure common to this format.",
-      "This page was last reviewed on 20 Jun 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "Slot Spin is a reel-based slot title, where each round comes down to how symbols land across the reels. It follows the same randomised-spin structure common to this format."
     ],
     "formatNotes": [
       "Payline count and reel layout in Slot Spin affect how often a spin produces a matching combination, as with most titles in this format.",
@@ -3157,8 +3151,7 @@ export const games: Game[] = [
     "image": "/games/yn-777.webp",
     "summary": "Yn 777 is a social, table-format title built for multiple players at once.",
     "description": [
-      "Yn 777 follows a table-style multiplayer structure, with rounds played out among several participants at once. This format is common across social and card-adjacent titles.",
-      "This page was last reviewed on 14 Jun 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "Yn 777 follows a table-style multiplayer structure, with rounds played out among several participants at once. This format is common across social and card-adjacent titles."
     ],
     "formatNotes": [
       "Like other table-based formats, Yn 777 typically shows all participants' basic status during a round, which shapes how decisions are made.",
@@ -3331,8 +3324,7 @@ export const games: Game[] = [
     "image": "/games/yono-games.webp",
     "summary": "Yono Games is a fish-table format title, built around a shooting and targeting mechanic.",
     "description": [
-      "Yono Games follows the fish-table structure common to this genre, with round-based targeting replacing the card or reel mechanics found elsewhere.",
-      "This page was last reviewed on 12 Jul 2026; any promo-code or voucher reports since then are reflected in the sections below."
+      "Yono Games follows the fish-table structure common to this genre, with round-based targeting replacing the card or reel mechanics found elsewhere."
     ],
     "formatNotes": [
       "Because targets move within a round of Yono Games, positioning and timing tend to matter more than in a purely turn-based format.",
