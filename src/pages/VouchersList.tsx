@@ -76,7 +76,8 @@ export function VouchersList() {
               The agent request below is not a referral or invite-code service — submitting it
               does not generate a personal referral link or a signup credit. See our{' '}
               <Link to="/blog/uono-voucher-guide/">Uono Voucher Guide</Link> for how voucher terms
-              generally work.
+              generally work, or read{' '}
+              <Link to="/blog/all-yono-voucher-2026/">why there is no single All Yono voucher for 2026</Link>.
             </p>
           </div>
 

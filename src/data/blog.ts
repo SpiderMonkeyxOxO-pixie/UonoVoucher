@@ -6765,6 +6765,61 @@ const allBlogPosts: BlogPost[] = [
       { question: `Where can I check for an updated IND Bingo promo-code status?`, answer: `The [promo-codes tracker](/promo-codes/) will add an entry for IND Bingo once a code is reported and reviewed.` },
     ],
   },
+  {
+    id: 'blog-all-yono-voucher-2026',
+    slug: 'all-yono-voucher-2026',
+    title: `All Yono Voucher 2026: What Exists and What Does Not`,
+    metaTitle: `All Yono Voucher 2026: What's Real and What Isn't`,
+    metaDescription: `There is no single All Yono voucher that works in every app. See the dated status of 7 Yono code records and how Yono and Uono names differ.`,
+    excerpt: `Is there one All Yono voucher for 2026? No. Here is the dated record for seven Yono apps, and how to tell a voucher from a promo code.`,
+    category: 'Promo-Code Updates',
+    publishedAt: '2026-12-14',
+    image: '/s-blog/all-yono-voucher-2026.webp',
+    imageAlt: `Seven coloured blank vouchers, each tied to its own app tile, above one large torn voucher`,
+    content: [
+      { type: 'paragraph', text: `**Quick answer:** There is no single "All Yono voucher" for 2026 that works in every Yono app. Each app runs its own offers, so a code belongs to one app and one campaign. Our records show no current code for any of the seven Yono-named apps. The latest check was on 12 July 2026, and that code had expired.` },
+
+      { type: 'heading', level: 2, text: `Yono code records, by date` },
+      { type: 'paragraph', text: `These are the records in our [promo-code tracker](/promo-codes/) on 14 December 2026. The date matters more than the label, because codes expire quickly.` },
+      {
+        type: 'table',
+        headers: [`App`, `Label on record`, `Last checked`],
+        rows: [
+          [`[Yono Games](/promo-codes/promo-yono-games/)`, `Expired`, `12 Jul 2026`],
+          [`[Yono Arcade](/promo-codes/promo-yono-arcade/)`, `Reported by users`, `4 Jul 2026`],
+          [`[Yono Rummy](/promo-codes/promo-yono-rummy/)`, `Expired`, `27 Jun 2026`],
+          [`[Yono VIP](/promo-codes/promo-yono-vip/)`, `Checked`, `25 Jun 2026`],
+          [`[Yono Slots](/promo-codes/promo-yono-slots/)`, `Expired`, `17 Jun 2026`],
+          [`[Yono 777](/promo-codes/promo-yono-777/)`, `Checked`, `15 Jun 2026`],
+          [`[YN 777](/promo-codes/promo-yn-777/)`, `Reported by users`, `14 Jun 2026`],
+        ],
+      },
+      { type: 'paragraph', text: `Three are expired. The other four were last looked at five or more months ago, so treat them as old, not as working.` },
+
+      { type: 'heading', level: 2, text: `Yono voucher or Uono voucher?` },
+      { type: 'paragraph', text: `The spellings get mixed up. This site is called UonoVoucher and follows apps on the Uono network, several of which use "Yono" in their own names. We are independent. We do not issue vouchers for any app, and we are not connected to SBI YONO or to other sites with similar names.` },
+      { type: 'paragraph', text: `People also use one word for three different things:` },
+      { type: 'list', items: [
+        `**Promo code:** text you type into an app to claim an offer.`,
+        `**Voucher:** usually a fixed credit or benefit, sometimes sent to one account only.`,
+        `**Referral code:** identifies who invited you.`,
+      ] },
+      { type: 'paragraph', text: `An app may have a separate box for each. Our [voucher guide](/blog/uono-voucher-guide/) covers the types in detail.` },
+
+      { type: 'heading', level: 2, text: `Where new vouchers appear` },
+      { type: 'paragraph', text: `We do not keep a separate, checked list of vouchers. New drops are posted on the Telegram channel linked from our [vouchers page](/vouchers/). An unexpired post can still fail if it is limited to new users, one region or a set number of claims.` },
+
+      { type: 'heading', level: 2, text: `When to walk away` },
+      { type: 'paragraph', text: `Close the page if it says one code works on "all Yono apps", asks for an OTP or UPI PIN, or wants a payment to release a voucher. None of those is needed to enter a code.` },
+      { type: 'paragraph', text: `18+ only. A voucher does not change the law: India's Online Gaming Act, 2025 bans online money games.` },
+    ],
+    faqs: [
+      { question: `Is there one voucher code for all Yono apps?`, answer: `No. Each app runs its own campaigns, so a code for Yono Rummy is not a code for Yono 777 or any other app.` },
+      { question: `Is there a working All Yono voucher today?`, answer: `Not in our records. The most recent check on any Yono-named app was 12 July 2026, and that code had already expired.` },
+      { question: `Is UonoVoucher the same as All Yono Voucher?`, answer: `UonoVoucher is our own independent site. We do not run other sites with similar names, and we do not issue vouchers for any app.` },
+      { question: `What is the difference between a Yono voucher and a promo code?`, answer: `A promo code is text you enter to claim an offer. A voucher is usually a fixed credit or benefit that may be tied to one account.` },
+    ],
+  },
 ];
 
 // Scheduled posts stay hidden (list page, detail page, HTML sitemap) until 07:00 IST on their publishedAt date.

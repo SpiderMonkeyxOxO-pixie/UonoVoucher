@@ -15,7 +15,7 @@ export function BlogDetail() {
 
   return (
     <>
-      <Seo title={post.metaTitle ?? post.title} description={post.metaDescription ?? post.excerpt} path={`/blog/${post.slug}/`} />
+      <Seo title={post.metaTitle ?? post.title} description={post.metaDescription ?? post.excerpt} path={`/blog/${post.slug}/`} image={post.image} type="article" />
       <StructuredData
         id={`blog-${post.slug}`}
         breadcrumb={[
@@ -24,6 +24,14 @@ export function BlogDetail() {
           { name: post.title, path: `/blog/${post.slug}/` },
         ]}
         faq={post.faqs}
+        article={{
+          headline: post.title,
+          description: post.metaDescription ?? post.excerpt,
+          path: `/blog/${post.slug}/`,
+          datePublished: post.publishedAt,
+          dateModified: post.updatedAt ?? post.publishedAt,
+          image: post.image,
+        }}
       />
       <div className="page-hero">
         <div className="container">
@@ -42,7 +50,7 @@ export function BlogDetail() {
           {post.image && (
             <img
               src={post.image}
-              alt={post.title}
+              alt={post.imageAlt ?? post.title}
               style={{
                 width: '100%',
                 maxWidth: 720,

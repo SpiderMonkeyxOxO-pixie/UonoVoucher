@@ -59,7 +59,11 @@ export function GamesList() {
             <Link to="/blog/uono-games-guide/" style={{ color: 'var(--violet)', textDecoration: 'underline' }}>
               Uono games guide
             </Link>{' '}
-            to learn about game categories.
+            to learn about game categories, or see{' '}
+            <Link to="/blog/all-yono-voucher-2026/" style={{ color: 'var(--violet)', textDecoration: 'underline' }}>
+              what exists under the name “All Yono voucher”
+            </Link>
+            .
           </p>
           <p style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>
             UonoVoucher is an independent informational website and is not affiliated with, sponsored by or

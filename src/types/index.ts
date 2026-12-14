@@ -79,6 +79,8 @@ export interface BlogPost {
   updatedAt?: string;
   /** Featured image shown on the blog card and at the top of the article. */
   image?: string;
+  /** Alt text for the featured image. Falls back to `title`. */
+  imageAlt?: string;
   /** Legacy plain-paragraph body, used when `content` is absent. */
   body?: string[];
   /** Rich, structured body (headings/paragraphs/lists/tables) for longer editorial articles. */

@@ -4,6 +4,9 @@ interface SeoProps {
   title: string;
   description: string;
   path?: string;
+  /** Root-relative social image. Falls back to the site logo. */
+  image?: string;
+  type?: 'website' | 'article';
 }
 
 const SITE_NAME = 'UonoVoucher';
@@ -40,24 +43,25 @@ function setCanonical(href: string) {
   el.setAttribute('href', href);
 }
 
-export function Seo({ title, description, path = '/' }: SeoProps) {
+export function Seo({ title, description, path = '/', image, type = 'website' }: SeoProps) {
   useEffect(() => {
     const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
     document.title = fullTitle;
+    const socialImage = image ? `${SITE_URL}${image}` : SITE_IMAGE;
     setMetaByName('description', description);
     const url = `${SITE_URL}${path}`;
     setCanonical(url);
     setMetaByProperty('og:title', fullTitle);
     setMetaByProperty('og:description', description);
     setMetaByProperty('og:url', url);
-    setMetaByProperty('og:type', 'website');
+    setMetaByProperty('og:type', type);
     setMetaByProperty('og:site_name', SITE_NAME);
-    setMetaByProperty('og:image', SITE_IMAGE);
+    setMetaByProperty('og:image', socialImage);
     setMetaByName('twitter:card', 'summary_large_image');
     setMetaByName('twitter:title', fullTitle);
     setMetaByName('twitter:description', description);
-    setMetaByName('twitter:image', SITE_IMAGE);
-  }, [title, description, path]);
+    setMetaByName('twitter:image', socialImage);
+  }, [title, description, path, image, type]);
 
   return null;
 }
