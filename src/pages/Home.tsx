@@ -18,9 +18,9 @@ export function Home() {
       />
       <Hero />
       <UpcomingGameSection
-        name="Spin Dost"
-        image="/games/spin-dost.webp"
-        releaseDate="2026-12-01T08:00:00+05:30"
+        name="KKK Rummy"
+        image="/games/kkk-rummy.webp"
+        releaseDate="2026-12-21T08:00:00+05:30"
         releaseTimeLabel="8:00 AM IST"
       />
       <PromoCodeSection />
