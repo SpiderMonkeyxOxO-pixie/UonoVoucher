@@ -4879,23 +4879,60 @@ const allBlogPosts: BlogPost[] = [
     ],
   },
   {
+    id: 'blog-gogo-rummy-promo-code-today-status',
+    slug: 'gogo-rummy-promo-code-today-status',
+    title: `Gogo Rummy Promo Code Today: Is There One?`,
+    metaTitle: `Gogo Rummy Promo Code Today: Is There One?`,
+    metaDescription: `No Gogo Rummy promo code is confirmed on 17 December 2026. Where real codes appear, how to spot a fake one, and what a code can actually unlock.`,
+    excerpt: `No Gogo Rummy promo code is confirmed today. Here is where a real one would appear and the signs that a code you found elsewhere is fake.`,
+    category: 'Promo-Code Updates',
+    publishedAt: '2026-12-17',
+    image: '/s-blog/gogo-rummy-promo-code-today-status.webp',
+    content: [
+      { type: 'paragraph', text: `As of 17 December 2026 we have no confirmed [Gogo Rummy](/uono-games/gogo-rummy) promo code. Gogo Rummy itself is live: its download page opened on the same day. The app just hasn't given us a code we can check, and we don't list codes we haven't checked.` },
+
+      { type: 'heading', level: 2, text: `Where a real Gogo Rummy code would show up` },
+      { type: 'paragraph', text: `We haven't seen Gogo Rummy announce a code anywhere we can check. If it releases one, look for it inside the app first, on its rewards or redeem screen. When we can confirm a code, it goes on our [promo-codes page](/promo-codes/) with the time slot we saw it in. Until then, this post says "none confirmed" rather than guessing.` },
+
+      { type: 'heading', level: 2, text: `Signs a Gogo Rummy code is fake` },
+      { type: 'list', items: [
+        `It asks you to log in, pay, or share an OTP before showing the code. A real code is just text you type into the app.`,
+        `It promises a fixed cash amount to every user. Real codes are usually limited to new users, a deposit level, or a time window.`,
+        `It sends you to a download link that isn't the one on Gogo Rummy's [game page](/uono-games/gogo-rummy).`,
+        `It has no date. A code with no "checked on" date could be months old.`,
+      ] },
+
+      { type: 'heading', level: 2, text: `What a promo code can unlock` },
+      { type: 'paragraph', text: `On rummy apps, a code typically adds bonus balance, a deposit match, or entry to a specific table. Bonus balance often can't be withdrawn straight away. Read the in-app terms before you rely on a code's value. Our [promo code guide](/blog/what-is-a-promo-code/) explains the common types.` },
+
+      { type: 'paragraph', text: `**18+ note:** Gogo Rummy is for users 18 and over. Online money games are prohibited in India under the Online Gaming Act, 2025. Never pay to "unlock" a code.` },
+    ],
+    faqs: [
+      { question: `Is there a Gogo Rummy promo code today?`, answer: `None is confirmed as of 17 December 2026. We add one to our promo-codes page only after checking it.` },
+      { question: `Where would a Gogo Rummy promo code appear?`, answer: `Inside the app first, on its rewards or redeem screen. We list one only after checking it.` },
+      { question: `Is a Gogo Rummy code that asks for my OTP real?`, answer: `No. Redeeming a code never needs your OTP, UPI PIN or password.` },
+      { question: `Can I withdraw money I get from a Gogo Rummy code?`, answer: `Usually not straight away. Bonus balance from a code normally has conditions; check the in-app terms.` },
+    ],
+  },
+  {
     id: 'blog-vip-rummy-promo-code-today-status',
     slug: 'vip-rummy-promo-code-today-status',
-    title: `VIP Rummy Promo Code: Current Status`,
-    metaTitle: `VIP Rummy Promo Code: Current Status`,
-    metaDescription: `VIP Rummy launches 20 October 2026. No promo code has been confirmed yet — tracked and updated here as soon as one is verified.`,
-    excerpt: `VIP Rummy launches 20 October 2026. No promo code has been confirmed yet — this page is updated the moment one is verified.`,
+    title: `VIP Rummy Promo Code Today: Current Status`,
+    metaTitle: `VIP Rummy Promo Code Today: Current Status`,
+    metaDescription: `No VIP Rummy promo code is confirmed on 17 December 2026. VIP Rummy launched on 20 October; here is how we check codes and how to spot fake ones.`,
+    excerpt: `No VIP Rummy promo code is confirmed as of 17 December 2026. How we check codes, and the signs of a fake one.`,
     category: 'Promo-Code Updates',
     publishedAt: '2026-10-20',
+    updatedAt: '2026-12-17',
     image: '/s-blog/vip-rummy-promo-code-today-status.webp',
     content: [
-      { type: 'paragraph', text: `VIP Rummy launched today, 20 October 2026 at 8:00 AM IST (its [game page](/uono-games/vip-rummy) has the download link), and no promo code has been confirmed as of publish time — this page will be updated the moment one is verified, the same way we track every other game's promo code status on this site.` },
+      { type: 'paragraph', text: `As of 17 December 2026 no [VIP Rummy](/uono-games/vip-rummy) promo code has been confirmed. VIP Rummy launched on 20 October 2026 at 8:00 AM IST, and its game page has the download link. When a code can be checked against the app itself, it goes on our [promo-codes page](/promo-codes/) first.` },
 
       { type: 'heading', level: 2, text: `What a promo code can and can't do` },
       { type: 'paragraph', text: `A promo code typically unlocks a bonus credit, deposit match, or similar reward when entered at signup or in a dedicated redemption screen — but only if it's genuinely issued by the app itself. A code with no verified source does nothing except risk wasted time or exposure to a phishing attempt disguised as a "redeem" page.` },
 
-      { type: 'heading', level: 2, text: `Why launch day specifically needs caution` },
-      { type: 'paragraph', text: `New app launches are a common target for fake promo code posts designed to capture search traffic for a brand-new name before the real app has published anything. Until we can confirm a code against the app's own system, we won't list one.` },
+      { type: 'heading', level: 2, text: `Why new apps attract fake codes` },
+      { type: 'paragraph', text: `New app launches are a common target for fake promo code posts designed to capture search traffic for a brand-new name in the weeks after a launch, before the real app has published a code. Until we can confirm a code against the app's own system, we won't list one.` },
 
       { type: 'heading', level: 2, text: `How this page gets updated` },
       { type: 'paragraph', text: `Once VIP Rummy issues a verifiable promo code, we check it the same way we check every other code tracked on this site before publishing — confirmed working, confirmed source, confirmed terms.` },
@@ -4903,10 +4940,9 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `**18+ note:** This is real-money gaming content. Never pay to "unlock" a promo code, and never enter payment details on a page promising one before you've installed the official app.` },
     ],
     faqs: [
-      { question: `Is there a VIP Rummy promo code today?`, answer: `Not confirmed as of launch. Check back — this page is updated as soon as one is verified.` },
+      { question: `Is there a VIP Rummy promo code today?`, answer: `None is confirmed as of 17 December 2026. We add one only after checking it.` },
       { question: `What does a promo code actually do?`, answer: `Unlocks a bonus or reward when entered in the app, but only if genuinely issued by the app itself.` },
       { question: `Is it safe to search for a VIP Rummy promo code right now?`, answer: `Be cautious — new launches attract fake "promo code" pages. Only trust codes confirmed against the app's own system.` },
-      { question: `How often is this page checked?`, answer: `Regularly, matching this site's standard promo-code tracking cadence.` },
     ],
   },
   {
