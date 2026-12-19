@@ -599,7 +599,8 @@ const allBlogPosts: BlogPost[] = [
     excerpt: `A complete guide to Uono games, including the main game categories, common platform features, directory structure, individual game pages and essential verification checks.`,
     category: 'Uono Game Guides',
     publishedAt: '2026-07-18',
-    image: '/s-blog/uono-games-guide.jpg',
+    updatedAt: '2026-12-19',
+    image: '/s-blog/uono-games-guide-2026.jpg',
     content: [
       { type: 'paragraph', text: `Uono games cover several digital game categories, including fishing, slots, skill, multiplayer, flight-style and casual formats. People searching for a Uono games list may be trying to find a specific title, compare different categories or understand how the Uono Play game directory is organised.` },
       { type: 'paragraph', text: `Not every Uono game uses the same rules, controls or account requirements. A fishing game may work very differently from a multiplayer card game, while a flight-style title may use a completely different interface from a slot-style game.` },
@@ -894,6 +895,37 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: 'Do not assume the game is available in every location.' },
       { type: 'paragraph', text: 'For a complete checklist, read [how to verify a gaming platform](/blog/how-to-verify-a-gaming-platform/).' },
 
+      { type: 'heading', level: 2, text: `What is verify.uonoplay.com, and what does it prove?` },
+      { type: 'paragraph', text: `A "Gentle Reminder" carrying the Uono Play name says: "Counterfeit games are not certified and may pose security risks and financial threats." It tells people to use verify.uonoplay.com "to ensure your rights are protected". The same reminder sits at the bottom of that page.` },
+      { type: 'paragraph', text: `We opened the address directly on 19 December 2026 at 18:18 IST. This is what it showed.` },
+      {
+        type: 'table',
+        headers: [`On the page`, `What we saw, 19 Dec 2026, 18:18 IST`],
+        rows: [
+          [`Certification claim`, `"UONO PLAY® products have been rigorously dual certified and tested by global authorities BMM and GA", covering the RNG algorithm, game mathematics and rules`],
+          [`Text in the header image`, `"Licensed in UK and Malta" and "Certified by GA / BMM (UKGC)"`],
+          [`Licence or certificate number`, `None shown, and no link to BMM, GA or any regulator`],
+          [`Result`, `A red failure icon and the words "Verification Incomplete"`],
+          [`Anything to type in or upload`, `Nothing. No search box, form or file upload`],
+          [`What it asks you to do`, `"Join UONO PLAY Channel for Updates & Rewards", with one Telegram button and one WhatsApp button`],
+        ],
+      },
+      { type: 'paragraph', text: `The result was there as soon as the page loaded. We had not entered anything, and there was nowhere to enter it. We did not open the page from inside an app, so we cannot say whether it shows something different when an app sends you there.` },
+
+      { type: 'heading', level: 3, text: `What you can take from it` },
+      { type: 'list', items: [
+        `A page using the Uono Play name was online at this address when we checked.`,
+        `Opened on its own, it checks nothing. "Verification Incomplete" was shown before we did anything, so it is not a finding about any app.`,
+      ] },
+
+      { type: 'heading', level: 3, text: `What it does not show` },
+      { type: 'list', items: [
+        `That the BMM, GA, UK or Malta claims are true or current. No licence or certificate number is given, so you cannot check them from this page. We have not checked those bodies' own records.`,
+        `That the app on your phone is genuine. Nothing on the page is tied to a particular download or version.`,
+        `That playing is legal or safe in India. Online money games, whether called skill or chance, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. A foreign licence or a fairness test does not change that, and neither is a reason to deposit money.`,
+      ] },
+      { type: 'paragraph', text: `The page's main buttons lead to a Telegram or WhatsApp channel. Put any link, code or APK posted there through the [checks above](#how-to-verify-a-uono-game-or-application), and never share an OTP or UPI PIN. The page can change at any time. The details here are from our check on 19 December 2026.` },
+
       { type: 'heading', level: 2, text: 'Uono Game and Application Warning Signs' },
       { type: 'paragraph', text: 'Be cautious when a game or application shows several of the following issues.' },
       {
@@ -1019,6 +1051,7 @@ const allBlogPosts: BlogPost[] = [
       { question: 'Can Uono promo codes apply to specific games?', answer: 'Yes. Some promotional codes may be limited to selected titles, categories, users or campaign periods.' },
       { question: 'Can Uono vouchers apply to one game only?', answer: 'Yes. Voucher conditions may restrict use to a particular game, category, account or platform version.' },
       { question: 'How often should the Uono games directory be updated?', answer: 'The directory should be reviewed whenever a title is added, removed or changed. Individual pages should also display accurate last-updated dates.' },
+      { question: `Does verify.uonoplay.com prove a Uono Play app is genuine?`, answer: `No. When we opened it directly on 19 December 2026, it showed a BMM and GA certification claim, the result "Verification Incomplete" and buttons to join a Telegram or WhatsApp channel. It gave no licence or certificate number and had nothing to enter, so it does not show that an app is genuine, safe or legal in India.` },
     ],
   },
   {
