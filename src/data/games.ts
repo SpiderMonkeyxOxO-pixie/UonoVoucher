@@ -435,7 +435,7 @@ export const games: Game[] = [
       "As with other titles in its category, 777game is worth trying in a low-stakes round first to confirm how these mechanics play out in practice."
     ],
     "accessNotes": [
-      "We don't control what happens after the 777game download link is opened, since that page belongs to the app's own operator."
+      "We removed the 777game download link on 19 Dec 2026. The address we had on file now forwards to a different app, 123Rummy, so it no longer leads to 777game."
     ],
     "promoExplanation": [
       "There is no promo code currently on file for 777game. This section will be updated if one is reported or found during a future review."
@@ -449,11 +449,11 @@ export const games: Game[] = [
     "faqs": [
       {
         "question": "Is 777game currently available?",
-        "answer": "Yes — the Download button on this page links out to 777game's external listing."
+        "answer": "We can't confirm it. The download address we had on file now forwards to a different app, so we removed the link on 19 Dec 2026."
       },
       {
-        "question": "Where does 777game's Download button lead?",
-        "answer": "It opens 777game's external listing outside UonoVoucher, controlled by that game's own operator, not by us."
+        "question": "Why is there no Download button for 777game?",
+        "answer": "When we checked the old link on 19 Dec 2026, it opened 123Rummy instead of 777game. A button will return only if we are given a working 777game address."
       },
       {
         "question": "How often is 777game's promo code reviewed?",
@@ -473,8 +473,7 @@ export const games: Game[] = [
     "publishedAt": "2026-02-07",
     "reviewedAt": "2026-07-06",
     "codeStatus": "none",
-    "featured": true,
-    "downloadUrl": "https://www.777game2.com/?code=H53WZ731GKT&t=1781948890"
+    "featured": true
   },
   {
     "id": "game-789-jackpot",
@@ -605,7 +604,7 @@ export const games: Game[] = [
       "Bet 213 doesn't deviate meaningfully from the format's usual structure, based on what's been reported to us."
     ],
     "accessNotes": [
-      "Downloading Bet 213 takes you to the operator's own listing in a new tab. Review the requested permissions there before installing."
+      "We removed the Bet 213 download link on 19 Dec 2026, because the website address we had on file no longer loads."
     ],
     "promoExplanation": [
       "The promo code on file for Bet 213 was directly confirmed by our team as of 15 Jul 2026, which is why it carries a \"Checked\" label."
@@ -619,11 +618,11 @@ export const games: Game[] = [
     "faqs": [
       {
         "question": "Is Bet 213 currently available?",
-        "answer": "Yes — the Download button on this page links out to Bet 213's external listing."
+        "answer": "We can't confirm it. The website address we had on file stopped loading, so we removed the link on 19 Dec 2026."
       },
       {
-        "question": "Where does Bet 213's Download button lead?",
-        "answer": "It opens Bet 213's external listing outside UonoVoucher, controlled by that game's own operator, not by us."
+        "question": "Why is there no Download button for Bet 213?",
+        "answer": "The address behind it did not load when we checked on 19 Dec 2026. A button will return only if we are given a working Bet 213 address."
       },
       {
         "question": "How often is Bet 213's promo code reviewed?",
@@ -643,8 +642,7 @@ export const games: Game[] = [
     "publishedAt": "2025-11-17",
     "reviewedAt": "2026-07-15",
     "codeStatus": "checked",
-    "featured": false,
-    "downloadUrl": "https://www.bet213app.com/?code=2QTMHNTC4J9&t=1781949147"
+    "featured": false
   },
   {
     "id": "game-bingo-101",
@@ -1860,10 +1858,10 @@ export const games: Game[] = [
       "We don't control what happens after the Maha Games download link is opened, since that page belongs to the app's own operator."
     ],
     "promoExplanation": [
-      "The promo code on file for Maha Games was directly confirmed by our team as of 13 Dec 2026, which is why it carries a \"Checked\" label."
+      "The promo code on file for Maha Games was directly confirmed by our team as of 20 Jun 2026, which is why it carries a \"Checked\" label."
     ],
     "reviewNotes": [
-      "This entry for Maha Games was first published on 19 Aug 2025 and most recently reviewed on 13 Dec 2026. At that review, it carried a promo-code status of \"checked\" and a voucher status of \"active\"."
+      "This entry for Maha Games was first published on 19 Aug 2025 and most recently reviewed on 20 Jun 2026. At that review, it carried a promo-code status of \"checked\" and a voucher status of \"active\". We checked on 13 Dec 2026 that the download link still opens; the code itself was not re-tested then."
     ],
     "safetyNotes": [
       "This page reflects our own independent review of Maha Games and can change as new reports come in. Because the download is served by a third party, reviewing its requested permissions before installing is worth doing. We label unverified information clearly rather than presenting it as confirmed."
@@ -1893,7 +1891,7 @@ export const games: Game[] = [
     "metaTitle": "Maha Games — Promo Codes, Vouchers & Status",
     "metaDescription": "Maha Games promo-code status, voucher records and review dates — independently tracked by UonoVoucher.",
     "publishedAt": "2025-08-19",
-    "reviewedAt": "2026-12-13",
+    "reviewedAt": "2026-06-20",
     "codeStatus": "checked",
     "featured": false,
     "downloadUrl": "https://mahagames-a.com/?code=J245HMNW4C3&t=1781958855"
@@ -3610,7 +3608,7 @@ export const games: Game[] = [
     "image": "/games/ind-bingo.webp",
     "summary": "IND Bingo is a bingo-format title on the Yono network; no promo code has been confirmed for it yet.",
     "description": [
-      "IND Bingo is a real, listed title on the Yono network, with its own external listing at allyonostore.com/ind-bingo/. No promo code has been independently verified for it as of this review. This is IND Bingo's first entry on UonoVoucher.",
+      "IND Bingo is a title on the Yono network, which we first found on allyonostore.com. That website no longer loads as of 19 Dec 2026. No promo code has been independently verified for it as of this review. This is IND Bingo's first entry on UonoVoucher.",
       "IND Bingo is a separate app from Ind Bingo Rummy, another title in the same catalogue with its own listing page and icon. The two share part of a name but are not the same app, and nothing confirmed for one carries over to the other."
     ],
     "formatNotes": [
@@ -3618,7 +3616,7 @@ export const games: Game[] = [
       "IND Bingo's own ticket format and win conditions haven't been documented here yet. Treat the line above as a category-level description, not a confirmed spec for this app."
     ],
     "accessNotes": [
-      "The Download button on this page leads to IND Bingo's listing on allyonostore.com, the Yono network's own app catalogue, not a page hosted by UonoVoucher. Check the permissions it requests before installing, as with any title tracked here."
+      "We removed the IND Bingo download link on 19 Dec 2026, because allyonostore.com, the website it pointed to, no longer loads."
     ],
     "promoExplanation": [
       "No promo code is on file for IND Bingo. This is a new entry with no review history, so there's nothing from a past check to report either — the status is simply unconfirmed from the start, not a code that worked once and has since gone stale."
@@ -3632,7 +3630,7 @@ export const games: Game[] = [
     "faqs": [
       {
         "question": "Is IND Bingo currently available?",
-        "answer": "Yes — the Download button on this page links out to IND Bingo's external listing on allyonostore.com."
+        "answer": "We can't confirm it. The listing we linked to on allyonostore.com no longer loads, so we removed the link on 19 Dec 2026."
       },
       {
         "question": "Does IND Bingo have a promo code?",
@@ -3643,8 +3641,8 @@ export const games: Game[] = [
         "answer": "A bingo-format title on the Yono network. Its specific ticket format and round structure haven't been documented here in detail yet."
       },
       {
-        "question": "Where does IND Bingo's Download button lead?",
-        "answer": "To IND Bingo's own listing on allyonostore.com, the Yono network's app catalogue — not a page hosted by UonoVoucher."
+        "question": "Why is there no Download button for IND Bingo?",
+        "answer": "The website behind it, allyonostore.com, did not load when we checked on 19 Dec 2026. A button will return only if we are given a working IND Bingo address."
       },
       {
         "question": "How can I report outdated information on IND Bingo?",
@@ -3655,7 +3653,6 @@ export const games: Game[] = [
     "metaDescription": "IND Bingo promo-code status, voucher records and review dates — independently tracked by UonoVoucher.",
     "publishedAt": "2026-11-30",
     "reviewedAt": "2026-11-30",
-    "downloadUrl": "https://allyonostore.com/ind-bingo/",
     "codeStatus": "none",
     "featured": false
   },
