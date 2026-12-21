@@ -70,6 +70,17 @@ export function GameDetail() {
       </div>
 
       <GameHero game={game} />
+      {game.heroImage && (
+        <div className="container" style={{ paddingTop: 24 }}>
+          <img
+            src={game.heroImage}
+            alt={game.heroImageAlt ?? `${game.name} featured image`}
+            width={1200}
+            height={675}
+            style={{ width: '100%', height: 'auto', borderRadius: 16, display: 'block' }}
+          />
+        </div>
+      )}
 
       <section className="section">
         <div className="container">

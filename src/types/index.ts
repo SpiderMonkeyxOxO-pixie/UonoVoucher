@@ -17,6 +17,9 @@ export interface Game {
   name: string;
   category: GameCategory;
   image: string;
+  /** Optional 16:9 featured image shown under the game hero. Only set when one exists. */
+  heroImage?: string;
+  heroImageAlt?: string;
   summary: string;
   /** Short article-style body for the game's own page — a few short paragraphs, not the card blurb. */
   description: string[];

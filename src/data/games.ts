@@ -3711,6 +3711,65 @@ export const games: Game[] = [
     "downloadUrl": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
     "codeStatus": "none",
     "featured": false
+  },
+  {
+    "id": "game-kkk-rummy",
+    "slug": "kkk-rummy",
+    "name": "KKK Rummy",
+    "category": "skill",
+    "image": "/games/kkk-rummy.webp",
+    "summary": "KKK Rummy went live on 21 December 2026 at 8:00 AM IST. Its icon puts slot reels behind the word Rummy, and its game line-up is still unknown.",
+    "description": [
+      "There is no KKK Rummy promo code yet, but the app itself is out: it was released at 8:00 AM IST on 21 December 2026. Install it with the Download button on this page. We don't yet know who runs it or which games sit inside the app.",
+      "Going by the name alone, you might expect a rummy table. The icon tells a different story: gold KKK lettering over a row of slot reels that spell out RUMMY. We file it under Skill because every other Rummy-named app in this catalogue lives there. Treat that label as a filing choice. It says nothing certain about what KKK Rummy actually offers."
+    ],
+    "formatNotes": [
+      "We haven't been inside KKK Rummy's lobby, so there are no mode descriptions here yet. The reel artwork hints that it may carry more than card tables. Until someone checks the game list, that stays a guess, and this section will be rewritten once the list is known."
+    ],
+    "accessNotes": [
+      "Tapping Download opens the KKK Rummy download link in a new tab. That page is branded Saga Slots and the file it offers is named sagaslots; the operator confirmed it is the KKK Rummy link. UonoVoucher doesn't host the file. Play Store availability, file size and app version are all unknown at this point, so look closely at the permissions the installer requests before you allow them."
+    ],
+    "promoExplanation": [
+      "No KKK Rummy promo code is on our records. The app went live on 21 December 2026, and nobody has reported a code to us since, so there is nothing to check yet. When a code does come in, it will appear in this section along with the date we looked at it."
+    ],
+    "reviewNotes": [
+      "We wrote this entry on launch day, 21 December 2026, from three things: the launch date, the icon and the download link. Bonus amounts, deposit and withdrawal limits and the operator's name weren't available to us, so this page leaves them out instead of guessing."
+    ],
+    "safetyNotes": [
+      "KKK Rummy's operator is unknown, which is a good reason to go slowly. Compare the install link with the one on this page, check what permissions the app wants, and read its payment terms inside the app before adding any money. Real-money games carry a risk of loss, so decide on a limit before you start."
+    ],
+    "faqs": [
+      {
+        "question": "Has KKK Rummy launched?",
+        "answer": "Yes, from 21 December 2026 (8:00 AM IST). Tap Download on this page to get it."
+      },
+      {
+        "question": "Is there a KKK Rummy promo code?",
+        "answer": "Not on our records. No code has been reported to us, so this page shows \"No code on record\" until one is reported and checked."
+      },
+      {
+        "question": "Is KKK Rummy only a rummy app?",
+        "answer": "We can't say yet. The name says Rummy, but the icon shows slot reels, and we have not seen its game list yet."
+      },
+      {
+        "question": "What bonus or minimum deposit does KKK Rummy have?",
+        "answer": "We don't know either figure, and we won't publish numbers we haven't been able to check."
+      },
+      {
+        "question": "Who operates KKK Rummy?",
+        "answer": "That's still unknown. The download link goes to an outside site that UonoVoucher doesn't control."
+      }
+    ],
+    "metaTitle": "KKK Rummy Promo Code Status & Download",
+    "metaDescription": "KKK Rummy went live on 21 Dec 2026. No promo code on record yet; bonus, game list and operator are unknown. Current status and download link here.",
+    "publishedAt": "2026-12-21",
+    "reviewedAt": "2026-12-21",
+    "codeStatus": "none",
+    "featured": false,
+    "heroImage": "/games/kkk-rummy-featured.webp",
+    "heroImageAlt": "Layered paper-cut illustration of slot reels and playing cards in green and cream",
+    "downloadUrl": "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    "sortOrder": -5
   }
 ];
 
