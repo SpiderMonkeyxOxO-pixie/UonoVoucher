@@ -29,7 +29,9 @@ export function renderInline(text: string, keyPrefix: string): ReactNode[] {
       const label = match[2];
       const href = match[3];
       nodes.push(
-        href.startsWith('/') ? (
+        // /go/... is the server-side click tracker, not an app route: it must be a
+        // plain <a> (a router <Link> would try to render it as an app page).
+        href.startsWith('/') && !href.startsWith('/go/') ? (
           <Link key={`${keyPrefix}-${i++}`} to={href}>
             {label}
           </Link>

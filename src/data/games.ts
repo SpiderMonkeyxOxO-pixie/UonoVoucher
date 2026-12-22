@@ -68,7 +68,7 @@ export const games: Game[] = [
     "metaDescription": "Jeet Spin promo-code status, voucher records and review dates — independently tracked by UonoVoucher.",
     "publishedAt": "2026-09-29",
     "reviewedAt": "2026-09-30",
-    "downloadUrl": "https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445",
+    "downloadUrl": "/go/jeet-spin",
     "codeStatus": "none",
     "featured": true,
     "sortOrder": 1
@@ -128,7 +128,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-09-09",
     "codeStatus": "none",
     "featured": true,
-    "downloadUrl": "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
+    "downloadUrl": "/go/money-rummy",
     "sortOrder": 2
   },
   {
@@ -244,7 +244,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-29",
     "codeStatus": "none",
     "featured": true,
-    "downloadUrl": "https://www.winrummy10.com/?code=8JT9D83WCC3&t=1785293043",
+    "downloadUrl": "/go/winrummy",
     "sortOrder": 4
   },
   {
@@ -360,7 +360,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-07",
     "codeStatus": "expired",
     "featured": true,
-    "downloadUrl": "https://101z19.com/?code=398FMU1E4UC&t=1781948650"
+    "downloadUrl": "/go/101z"
   },
   {
     "id": "game-567-slots",
@@ -417,7 +417,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-15",
     "codeStatus": "checked",
     "featured": true,
-    "downloadUrl": "https://join567slots.cc/?code=9UXNF2XJ68V&t=1781948821"
+    "downloadUrl": "/go/567-slots"
   },
   {
     "id": "game-777game",
@@ -529,7 +529,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-14",
     "codeStatus": "reported",
     "featured": true,
-    "downloadUrl": "https://join789jackpots.cc/?code=VJJL7DL96SG&t=1781948943"
+    "downloadUrl": "/go/789-jackpots"
   },
   {
     "id": "game-abc-rummy",
@@ -586,7 +586,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-26",
     "codeStatus": "none",
     "featured": false,
-    "downloadUrl": "https://www.11abcrummy.com/?code=6X4TN4LWGST&t=1781949033"
+    "downloadUrl": "/go/abc-rummy"
   },
   {
     "id": "game-bet-213",
@@ -699,7 +699,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-03",
     "codeStatus": "unconfirmed",
     "featured": false,
-    "downloadUrl": "https://bingo101.info/?code=3WFYXGESSL8&t=1781949273"
+    "downloadUrl": "/go/bingo-101"
   },
   {
     "id": "game-boss-rummy",
@@ -756,7 +756,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-07",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://www.bossrummyv.com/?code=9HF54MYMV8X&t=1781969528"
+    "downloadUrl": "/go/boss-rummy"
   },
   {
     "id": "game-club-inr",
@@ -813,7 +813,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-01",
     "codeStatus": "none",
     "featured": false,
-    "downloadUrl": "https://clubinr2.top/?code=WZJ9KYQMY2X&t=1781949863"
+    "downloadUrl": "/go/club-inr"
   },
   {
     "id": "game-game-rummy",
@@ -869,7 +869,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-04",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://gamerummyq.com/?code=GAF5Y5CUMVU&t=1781950990"
+    "downloadUrl": "/go/game-rummy"
   },
   {
     "id": "game-gogo-rummy",
@@ -926,7 +926,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-20",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://www.gogorummy30.com/?code=V4U7LU1TUDZ&t=1781951275"
+    "downloadUrl": "/go/gogo-rummy"
   },
   {
     "id": "game-hi-rummy",
@@ -983,7 +983,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-19",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://joinhirummy.cc/?code=RX37ZA9H7G7&t=1781952763"
+    "downloadUrl": "/go/hi-rummy"
   },
   {
     "id": "game-hindi777",
@@ -1040,7 +1040,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-24",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://www.hindi777agent4.com/?code=7LFAXV7ZFX2&t=1781953691"
+    "downloadUrl": "/go/hindi-777"
   },
   {
     "id": "game-ind-club",
@@ -1097,7 +1097,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-09",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://indclub38.com/?code=W231VYT9S4K&t=1781953944"
+    "downloadUrl": "/go/ind-club"
   },
   {
     "id": "game-ind-rummy",
@@ -1154,7 +1154,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-21",
     "codeStatus": "none",
     "featured": false,
-    "downloadUrl": "https://indrummyvip30.com/?code=2BAB6MWU1ST&t=1781954340"
+    "downloadUrl": "/go/ind-rummy"
   },
   {
     "id": "game-ind-slots",
@@ -1211,7 +1211,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-06",
     "codeStatus": "none",
     "featured": false,
-    "downloadUrl": "https://www.indslotsgame.com/?code=T2QAZY5XRX5&t=1781954995"
+    "downloadUrl": "/go/ind-slots"
   },
   {
     "id": "game-inr-rummy",
@@ -1268,7 +1268,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-15",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://inrrummysvip.net/?code=JMQK62EW7RW&t=1781969140"
+    "downloadUrl": "/go/inr-rummy"
   },
   {
     "id": "game-jaiho-777",
@@ -1324,7 +1324,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-10",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://jaiho777vip.website/?code=RZP8TTL2EXP&t=1781970780"
+    "downloadUrl": "/go/jaiho-777"
   },
   {
     "id": "game-jaiho-arcade",
@@ -1381,7 +1381,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-17",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://www.jaihoarcade48.com/?code=74SY92P3WEB&t=1781955258"
+    "downloadUrl": "/go/jaiho-arcade"
   },
   {
     "id": "game-jaiho-rummy",
@@ -1495,7 +1495,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-05",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://www.jaihoslots24.com/?code=QJS2Y15LD48&t=1781957788"
+    "downloadUrl": "/go/jaiho-slots"
   },
   {
     "id": "game-jaiho-spin",
@@ -1667,7 +1667,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-21",
     "codeStatus": "none",
     "featured": false,
-    "downloadUrl": "https://www.jaihowin11.com/?code=XZD1DCCQ3N4&t=1781958256"
+    "downloadUrl": "/go/jaiho-win"
   },
   {
     "id": "game-jaiho91",
@@ -1724,7 +1724,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-28",
     "codeStatus": "unconfirmed",
     "featured": false,
-    "downloadUrl": "https://jaiho91agents.com/?code=C42CFSG9NU1&t=1781970545"
+    "downloadUrl": "/go/jaiho-91"
   },
   {
     "id": "game-joy-rummy",
@@ -1781,7 +1781,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-02",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://www.joyrummy8.com/?code=J5KZREFFUG5&t=1781969686"
+    "downloadUrl": "/go/joy-rummy"
   },
   {
     "id": "game-love-rummy",
@@ -1838,7 +1838,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-04",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://www.loverummy88.com/?code=R6KTL37DEVW&t=1781958746"
+    "downloadUrl": "/go/love-rummy"
   },
   {
     "id": "game-maha-games",
@@ -1894,7 +1894,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-20",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://mahagames-a.com/?code=J245HMNW4C3&t=1781958855"
+    "downloadUrl": "/go/maha-games"
   },
   {
     "id": "game-max-rummy",
@@ -1951,7 +1951,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-10",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://www.maxrummy99.com/?code=QUMV1MBQR7L&t=1783566019",
+    "downloadUrl": "/go/max-rummy",
     "sortOrder": 4
   },
   {
@@ -2009,7 +2009,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-17",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://www.mbmbet21.com/?code=UPHZHE49PH6&t=1781958952"
+    "downloadUrl": "/go/mbm-bet"
   },
   {
     "id": "game-cash-rummy",
@@ -2061,7 +2061,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-11-05",
     "codeStatus": "none",
     "featured": true,
-    "downloadUrl": "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
+    "downloadUrl": "/go/cash-rummy",
     "sortOrder": -2
   },
   {
@@ -2114,7 +2114,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-11-16",
     "codeStatus": "none",
     "featured": true,
-    "downloadUrl": "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
+    "downloadUrl": "/go/123-rummy",
     "sortOrder": -3
   },
   {
@@ -2171,7 +2171,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-11-23",
     "codeStatus": "none",
     "featured": true,
-    "downloadUrl": "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
+    "downloadUrl": "/go/rush-gala",
     "sortOrder": -4
   },
   {
@@ -2229,7 +2229,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-17",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://neta7.vip/?code=DR0TFBX29CG&t=1781959176"
+    "downloadUrl": "/go/neta-vip"
   },
   {
     "id": "game-ok-rummy",
@@ -2285,7 +2285,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-10",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://www.okrummy48.com/?code=H2GNJTTB4TP&t=1781959294"
+    "downloadUrl": "/go/ok-rummy"
   },
   {
     "id": "game-rumble-rummy",
@@ -2342,7 +2342,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-13",
     "codeStatus": "unconfirmed",
     "featured": false,
-    "downloadUrl": "https://www.rumblerummy333.net/?code=82MDH43NXH9&t=1781961857"
+    "downloadUrl": "/go/rumble-rummy"
   },
   {
     "id": "game-rummy-91",
@@ -2456,7 +2456,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-18",
     "codeStatus": "unconfirmed",
     "featured": false,
-    "downloadUrl": "https://www.rummyludo1.com/?code=UWPCL2TP9N3&t=1781963324"
+    "downloadUrl": "/go/rummy-ludo"
   },
   {
     "id": "game-rummy77",
@@ -2570,7 +2570,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-27",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://rummy888vip37.com/?code=TPUREFESN3G&t=1781963064"
+    "downloadUrl": "/go/rummy-888"
   },
   {
     "id": "game-saga-slots",
@@ -2627,7 +2627,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-15",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://www.sagaslots23.com/?code=0QHQQDQR832&t=1781963464"
+    "downloadUrl": "/go/saga-slots"
   },
   {
     "id": "game-share-slots",
@@ -2797,7 +2797,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-22",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://slotswinnerk.com/?code=PGVZ35PE57E&t=1781965038"
+    "downloadUrl": "/go/slots-winner"
   },
   {
     "id": "game-spin-101",
@@ -2854,7 +2854,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-22",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://spin101-f.com/?code=Z9BRWVJXE7T&t=1781966141"
+    "downloadUrl": "/go/spin-101"
   },
   {
     "id": "game-spin-crush",
@@ -2911,7 +2911,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-15",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://spincrush61.com/?code=ADE75XVN5W2&t=1782646860"
+    "downloadUrl": "/go/spin-crush"
   },
   {
     "id": "game-spin-gold",
@@ -2968,7 +2968,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-12",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://spingoldvipagent.cc/?code=S9VSKRLMRJB&t=1781965765"
+    "downloadUrl": "/go/spin-gold"
   },
   {
     "id": "game-spin-winner",
@@ -3025,7 +3025,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-13",
     "codeStatus": "unconfirmed",
     "featured": false,
-    "downloadUrl": "https://spinwinner-y.com/?code=QVT5YKQQ4ZZ&t=1781966029"
+    "downloadUrl": "/go/spin-winner"
   },
   {
     "id": "game-top-rummy",
@@ -3139,7 +3139,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-07",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://www.yesspinclub.com/?code=47TPM5YAUBY&t=1781968075"
+    "downloadUrl": "/go/yes-spin"
   },
   {
     "id": "game-yn-777",
@@ -3195,7 +3195,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-14",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://www.y754.com/?code=4SW8P8RDE8P&t=1781968442"
+    "downloadUrl": "/go/yn-777"
   },
   {
     "id": "game-yono-777",
@@ -3253,7 +3253,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-29",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://yononewgames.vip/?code=SCHFQRY8DAS",
+    "downloadUrl": "/go/yono-777",
     "sortOrder": 2
   },
   {
@@ -3311,7 +3311,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-09",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://yonoofficial1.com/?code=96LVCHSK6LN&t=1781968544",
+    "downloadUrl": "/go/yono-arcade",
     "sortOrder": 7
   },
   {
@@ -3368,7 +3368,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-12",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://yonogamese.com/?code=GK19NGYEZT2&t=1781968659",
+    "downloadUrl": "/go/yono-games",
     "sortOrder": 6
   },
   {
@@ -3426,7 +3426,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-07",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://yonorummy044.com/?code=VIPDW9AGUXM&t=1781968802",
+    "downloadUrl": "/go/yono-rummy",
     "sortOrder": 5
   },
   {
@@ -3484,7 +3484,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-22",
     "codeStatus": "expired",
     "featured": false,
-    "downloadUrl": "https://www.uonoslots.fun/?code=59YLFBFUNDL&t=1781968918"
+    "downloadUrl": "/go/yono-slots"
   },
   {
     "id": "game-yono-vip",
@@ -3541,7 +3541,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-30",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://uonovipplay.vip/?code=9U8GYEWZ9LN&t=1781969008"
+    "downloadUrl": "/go/yono-vip"
   },
   {
     "id": "game-vip-rummy",
@@ -3597,7 +3597,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-10-20",
     "codeStatus": "none",
     "featured": true,
-    "downloadUrl": "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
+    "downloadUrl": "/go/vip-rummy",
     "sortOrder": -1
   },
   {
@@ -3708,7 +3708,7 @@ export const games: Game[] = [
     "metaDescription": "Spin Dost launched 1 Dec 2026. Promo-code status and review dates — independently tracked by UonoVoucher.",
     "publishedAt": "2026-12-01",
     "reviewedAt": "2026-12-01",
-    "downloadUrl": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    "downloadUrl": "/go/spindost",
     "codeStatus": "none",
     "featured": false
   },
@@ -3768,7 +3768,7 @@ export const games: Game[] = [
     "featured": false,
     "heroImage": "/games/kkk-rummy-featured.webp",
     "heroImageAlt": "Layered paper-cut illustration of slot reels and playing cards in green and cream",
-    "downloadUrl": "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    "downloadUrl": "/go/saga-slots",
     "sortOrder": -5
   }
 ];

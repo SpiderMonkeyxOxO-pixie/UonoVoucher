@@ -5278,7 +5278,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `₹50–500 welcome bonus (range, unverified). ₹100 minimum withdrawal. Both the operator's own stated claims.` },
 
       { type: 'heading', level: 2, text: `Downloading Cash Rummy` },
-      { type: 'paragraph', text: `Download Cash Rummy from its [official listing](https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345). UonoVoucher does not host APK files — review the requested permissions before installing.` },
+      { type: 'paragraph', text: `Download Cash Rummy from its [official listing](/go/cash-rummy). UonoVoucher does not host APK files — review the requested permissions before installing.` },
 
       { type: 'heading', level: 2, text: `Before you trust a Cash Rummy code from somewhere else` },
       { type: 'list', items: [
@@ -5348,7 +5348,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `Not confirmed. 123Rummy is newly launched and we haven't independently verified a welcome bonus amount or a minimum withdrawal figure for it yet. We won't publish a number here until one can be confirmed — treat any specific figure you see elsewhere as unverified until then.` },
 
       { type: 'heading', level: 2, text: `Downloading 123Rummy` },
-      { type: 'paragraph', text: `Download 123Rummy from its [official listing](https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556). UonoVoucher does not host APK files — review the requested permissions before installing.` },
+      { type: 'paragraph', text: `Download 123Rummy from its [official listing](/go/123-rummy). UonoVoucher does not host APK files — review the requested permissions before installing.` },
 
       { type: 'heading', level: 2, text: `Before you trust a 123Rummy code from somewhere else` },
       { type: 'list', items: [
@@ -6203,7 +6203,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'heading', level: 2, text: `What the last review recorded` },
       { type: 'paragraph', text: `This entry was first published on 14 Jan 2026 and most recently reviewed on 14 Jul 2026. At that review, it carried a promo-code status of "reported" and a voucher status of "active." The voucher status is worth flagging on its own: "active" describes what was true in mid-July, over four months ago. We haven't reverified it since, so treat "active" as a historical data point that needs rechecking, not a live guarantee that a voucher works today.` },
       { type: 'heading', level: 2, text: `Downloading 789 Jackpot` },
-      { type: 'paragraph', text: `Download 789 Jackpot from its [official listing](https://join789jackpots.cc/?code=VJJL7DL96SG&t=1781948943). That link carries a \`?code=\` parameter in the URL itself — we don't treat query-string values like that as a confirmed promo code, and neither should you. A code only earns a place on our tracker once it's been checked against a date, a source, and ideally a direct test, not because it happens to appear in a link. UonoVoucher doesn't host APK files for any title in this catalogue — review the permissions the installer requests before granting anything.` },
+      { type: 'paragraph', text: `Download 789 Jackpot from its [official listing](/go/789-jackpots). That link leads to a URL that carries a \`?code=\` parameter — we don't treat query-string values like that as a confirmed promo code, and neither should you. A code only earns a place on our tracker once it's been checked against a date, a source, and ideally a direct test, not because it happens to appear in a link. UonoVoucher doesn't host APK files for any title in this catalogue — review the permissions the installer requests before granting anything.` },
       { type: 'heading', level: 2, text: `How to check for a real 789 Jackpot code` },
       { type: 'paragraph', text: `We track 789 Jackpot the same way we track every title on this site: a code only moves from "reported" to "confirmed" after our team checks it directly, logs the date, and ties it to the window or campaign it actually applies to. Until that happens, it stays labeled exactly as what it is.` },
       { type: 'list', ordered: true, items: [
@@ -6341,7 +6341,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `Jaiho 91's own FAQ record states it plainly: "It means we couldn't verify the record either way at our last review — not that it's confirmed working or confirmed broken." That's also different from a "Reported" status used elsewhere on this site, which means a reader submitted a code our team hasn't independently checked yet. Jaiho 91's "unconfirmed" label isn't a reader report — it's our own team's review landing on an inconclusive result.` },
 
       { type: 'heading', level: 2, text: `Downloading Jaiho 91` },
-      { type: 'paragraph', text: `Download Jaiho 91 from its [official listing](https://jaiho91agents.com/?code=C42CFSG9NU1&t=1781970545). That link carries a \`?code=\` parameter in the URL itself — a code string is on record there, but per our no-invented-code policy we don't treat a query-string value like that as a confirmed, copyable promo code, and neither should you. A code only earns a place on our tracker once it's been checked against a date, a source, and ideally a direct test — not because it happens to appear in a download link. The download button itself opens an external listing outside UonoVoucher; we don't host or serve any installer file ourselves, so review the permissions it requests before installing.` },
+      { type: 'paragraph', text: `Download Jaiho 91 from its [official listing](/go/jaiho-91). That link leads to a URL that carries a \`?code=\` parameter — a code string is on record there, but per our no-invented-code policy we don't treat a query-string value like that as a confirmed, copyable promo code, and neither should you. A code only earns a place on our tracker once it's been checked against a date, a source, and ideally a direct test — not because it happens to appear in a download link. The download button itself opens an external listing outside UonoVoucher; we don't host or serve any installer file ourselves, so review the permissions it requests before installing.` },
 
       { type: 'heading', level: 2, text: `How to check for a real Jaiho 91 code` },
       { type: 'paragraph', text: `We track Jaiho 91 the same way we track every title on this site: a code only moves from "unconfirmed" to "confirmed" after our team checks it directly, logs the date, and ties it to the window or campaign it actually applies to. Until that happens, it stays labeled exactly as what it is.` },
