@@ -1399,7 +1399,8 @@ export const games: Game[] = [
       "The exact details for Jaiho Rummy can vary by app version, so treat the mechanics above as a general guide rather than a precise spec."
     ],
     "accessNotes": [
-      "The link for Jaiho Rummy leads off-site to its own listing. We'd recommend checking permissions and publisher details before confirming an install."
+      "The link for Jaiho Rummy leads off-site to its own listing. We'd recommend checking permissions and publisher details before confirming an install.",
+      "Jaiho Rummy now shares its referral link with Rush Gala, so the download button opens the Rush Gala download site (rushgala.club)."
     ],
     "promoExplanation": [
       "The promo code on file for Jaiho Rummy was directly confirmed by our team as of 5 Jul 2026, which is why it carries a \"Checked\" label."
@@ -1438,7 +1439,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-05",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://jaihorummyagent.club/?code=3NPMVPS8ECT&t=1781957652"
+    "downloadUrl": "/go/rush-gala"
   },
   {
     "id": "game-jaiho-slot",
@@ -1513,7 +1514,8 @@ export const games: Game[] = [
       "If Jaiho Spin changes its rules or format in a future update, this section will be revisited during our next scheduled review."
     ],
     "accessNotes": [
-      "Jaiho Spin is installed from its own external listing — treat the download link here as a shortcut, not a guarantee of what you'll find there."
+      "Jaiho Spin is installed from its own external listing — treat the download link here as a shortcut, not a guarantee of what you'll find there.",
+      "Jaiho Spin now shares its referral link with Rummy Zip, so the download button opens the Rummy Zip download site (rummyzip7.com)."
     ],
     "promoExplanation": [
       "We could not verify the promo code on file for Jaiho Spin either way during our 25 Jun 2026 review, so it's labelled \"Unconfirmed\" rather than working or not."
@@ -1552,7 +1554,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-23",
     "codeStatus": "unconfirmed",
     "featured": false,
-    "downloadUrl": "https://7jaihospinagent.com/?code=4168H4BCEUT&t=1781958114"
+    "downloadUrl": "/go/rummy-zip"
   },
   {
     "id": "game-jaiho-play",
@@ -2474,7 +2476,8 @@ export const games: Game[] = [
       "If Rummy 77 changes its rules or format in a future update, this section will be revisited during our next scheduled review."
     ],
     "accessNotes": [
-      "Rummy 77 is installed from its own external listing — treat the download link here as a shortcut, not a guarantee of what you'll find there."
+      "Rummy 77 is installed from its own external listing — treat the download link here as a shortcut, not a guarantee of what you'll find there.",
+      "Rummy 77 now shares its referral link with Maha Games, so the download button opens the Maha Games download site (mahagames49.com)."
     ],
     "promoExplanation": [
       "The promo code listed for Rummy 77 was submitted by readers and has not yet been independently confirmed by our team, as of our 10 Jul 2026 review."
@@ -2513,7 +2516,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-07-09",
     "codeStatus": "reported",
     "featured": false,
-    "downloadUrl": "https://rummy77z.vip/?code=F3VMY7HUKLD&t=1781962775"
+    "downloadUrl": "/go/maha-games"
   },
   {
     "id": "game-rummy888",
@@ -3043,7 +3046,8 @@ export const games: Game[] = [
       "The exact details for Top Rummy can vary by app version, so treat the mechanics above as a general guide rather than a precise spec."
     ],
     "accessNotes": [
-      "Top Rummy is installed from its own external listing — treat the download link here as a shortcut, not a guarantee of what you'll find there."
+      "Top Rummy is installed from its own external listing — treat the download link here as a shortcut, not a guarantee of what you'll find there.",
+      "Top Rummy now shares its referral link with Spin Rummy, so the download button opens the Spin Rummy download site (spinrummy.cx)."
     ],
     "promoExplanation": [
       "The promo code on file for Top Rummy was directly confirmed by our team as of 15 Jun 2026, which is why it carries a \"Checked\" label."
@@ -3082,7 +3086,7 @@ export const games: Game[] = [
     "reviewedAt": "2026-06-15",
     "codeStatus": "checked",
     "featured": false,
-    "downloadUrl": "https://www.toprummy.cc/?code=M4GW3PJNE81&t=1781967667"
+    "downloadUrl": "/go/spin-rummy"
   },
   {
     "id": "game-yes-spin",
