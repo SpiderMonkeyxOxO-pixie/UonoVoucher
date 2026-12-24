@@ -5106,7 +5106,7 @@ const allBlogPosts: BlogPost[] = [
     publishedAt: '2026-11-03',
     image: '/s-blog/rummy-promo-codes-every-game-status.webp',
     content: [
-      { type: 'paragraph', text: `There's no single "rummy promo code" that works across every rummy game. UonoVoucher tracks 23 separate rummy titles, each with its own operator, campaign and code history — the table below shows each one's real current status label and the date it was last reviewed, not a guessed or copy-pasted code.` },
+      { type: 'paragraph', text: `There's no single "rummy promo code" that works across every rummy game. UonoVoucher tracks 23 separate rummy titles, each a separate app with its own campaign and code history — the table below shows each one's real current status label and the date it was last reviewed, not a guessed or copy-pasted code.` },
 
       { type: 'heading', level: 2, text: `Why one table, not one code` },
       { type: 'paragraph', text: `"Rummy promo code" is a broad search covering 23 separately-operated apps on this tracker alone. A code for one does nothing on another, and a list that doesn't name the specific game isn't a usable record — it's a guess. For the general explanation of why no single code covers every Yono-style game, see [Yono Promo Code: Status Across All Games](/blog/yono-promo-code-all-games-status).` },
@@ -5168,7 +5168,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `**18+ note:** these games are restricted to users 18 and above. A promo code is a small incentive, not a reason to deposit more than planned or chase a loss.` },
     ],
     faqs: [
-      { question: `Is there one promo code that works on every rummy game?`, answer: `No. Each of the 23 rummy games tracked here is separately operated, with its own codes and campaigns. A code for one does not work on another.` },
+      { question: `Is there one promo code that works on every rummy game?`, answer: `No. Each of the 23 rummy games tracked here is a separate app with its own codes and campaigns. A code for one does not work on another.` },
       { question: `Why do most rummy games show a "None" status?`, answer: `"None" means no code has been independently recorded for that game as of its last review — it doesn't mean the game has no offers at all. Status can change between reviews.` },
       { question: `Which rummy game currently has the most recent review?`, answer: `VIP Rummy, last reviewed 20 October 2026, with a status of None as of that review.` },
       { question: `Where can I check if this table is still current?`, answer: `The [promo-code tracker](/promo-codes/) holds the live, same-source record for every game listed here.` },
@@ -6480,7 +6480,7 @@ const allBlogPosts: BlogPost[] = [
     publishedAt: '2026-11-25',
     image: '/s-blog/slots-promo-codes-every-game-status.webp',
     content: [
-      { type: 'paragraph', text: `There's no single "slots promo code" that works across every reel-and-spin title. UonoVoucher tracks 16 separate slots-format games, each run by its own operator with its own code history. The table below shows each one's real current status label and the date it was last reviewed — not a code copied from a forwarded message.` },
+      { type: 'paragraph', text: `There's no single "slots promo code" that works across every reel-and-spin title. UonoVoucher tracks 16 separate slots-format games, each a separate app with its own code history. The table below shows each one's real current status label and the date it was last reviewed — not a code copied from a forwarded message.` },
 
       { type: 'heading', level: 2, text: `Why a slots search doesn't land on one answer` },
       { type: 'paragraph', text: `"Slots promo code" covers 16 independently-operated apps on this tracker alone, and that's before counting the slots-format titles other sites track. A code that doesn't name which of these 16 it's for isn't a record, it's a guess. The general reason no single code spans every Yono-style game, slots or otherwise, is covered in [Yono Promo Code: Status Across All Games](/blog/yono-promo-code-all-games-status).` },
@@ -6540,7 +6540,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `**18+ note:** every game listed above is restricted to users 18 and older. Treat a promo code as a minor incentive on a purchase you'd make anyway, not a reason to deposit beyond what you'd planned.` },
     ],
     faqs: [
-      { question: `Is there one promo code that covers every slots game?`, answer: `No. Each of the 16 slots games tracked here is run by a separate operator with its own codes and campaigns. A code for one does not carry over to another.` },
+      { question: `Is there one promo code that covers every slots game?`, answer: `No. Each of the 16 slots games tracked here is a separate app with its own codes and campaigns. A code for one does not carry over to another.` },
       { question: `Why does "None" show up for 3 of the 16 games?`, answer: `"None" means no code has been independently recorded for that game as of its last review. It doesn't mean the operator is running no offers at all — only that nothing has reached this tracker and been confirmed.` },
       { question: `Which slots game has the most recent review?`, answer: `Jeet Spin, last reviewed 30 September 2026, carrying a status of None as of that review.` },
       { question: `Where can I check if this table is still current?`, answer: `The [promo-code tracker](/promo-codes/) holds the same, live record for every game in this table — check there if a row looks out of date.` },
@@ -6560,7 +6560,7 @@ const allBlogPosts: BlogPost[] = [
       { type: 'paragraph', text: `**There is no single app on this tracker named "Classic Rummy," so there is no single "classic rummy coupon code" either. "Classic rummy" is a format description — draw, discard, build sets and sequences — used by several independently-run titles. Below is the real, current coupon-code status for the four we track whose own pages describe them this way.**` },
 
       { type: 'heading', level: 2, text: `Why "classic rummy coupon codes" doesn't point to one app` },
-      { type: 'paragraph', text: `"Classic rummy" is the name of a card format, the same way "slots" describes a format rather than one game. On this tracker, four titles — Gogo Rummy, Joy Rummy, Ok Rummy and Rummy 91 — are each described on their own pages as following a classic rummy structure: draw a card, discard a card, and race to complete valid sets and sequences before the table does. Each is a separate app, run by its own operator, with its own code history and its own review date. A coupon code tied to one of them has no bearing on the other three.` },
+      { type: 'paragraph', text: `"Classic rummy" is the name of a card format, the same way "slots" describes a format rather than one game. On this tracker, four titles — Gogo Rummy, Joy Rummy, Ok Rummy and Rummy 91 — are each described on their own pages as following a classic rummy structure: draw a card, discard a card, and race to complete valid sets and sequences before the table does. Each is a separate app with its own code history and its own review date. A coupon code tied to one of them has no bearing on the other three.` },
 
       { type: 'heading', level: 2, text: `All 4 classic-format rummy games we track, today's status` },
       {
@@ -6607,7 +6607,7 @@ const allBlogPosts: BlogPost[] = [
     ],
     faqs: [
       { question: `Is there a game called "Classic Rummy" on this site?`, answer: `No. "Classic rummy" is a format description, not the name of an app we track. Four separate titles — Gogo Rummy, Joy Rummy, Ok Rummy and Rummy 91 — are each described on their own pages as following this format.` },
-      { question: `Is there one coupon code that works for all classic-format rummy games?`, answer: `No. Each of the four games above is run by a separate operator with its own code history. A code tied to one app has no bearing on the other three.` },
+      { question: `Is there one coupon code that works for all classic-format rummy games?`, answer: `No. Each of the four games above is a separate app with its own code history. A code tied to one app has no bearing on the other three.` },
       { question: `Which of the 4 classic rummy games currently has a working code?`, answer: `Gogo Rummy and Ok Rummy both carry a "Checked" status as of their last reviews (15 Jun 2026 and 15 Jul 2026). Rummy 91 is "Reported" and Joy Rummy is "Expired."` },
       { question: `Where can I check if this table is still current?`, answer: `Check the [promo-code tracker](/promo-codes/) itself — it's the live record this table was built from, so it reflects any change first.` },
     ],
@@ -6727,7 +6727,7 @@ const allBlogPosts: BlogPost[] = [
     ],
     faqs: [
       { question: `Is 3NPMVPS8ECT still a working Jaiho Rummy promo code?`, answer: `Not confirmed. It was checked and verified on 5 July 2026 but hasn't been re-tested since — treat it as unverified until this page is updated with a current check.` },
-      { question: `Is Jaiho Rummy part of the same network as Jaiho 777 and Jaiho Play?`, answer: `Yes. It's one of eight Jaiho-branded titles tracked on this site, though each runs its own separate operator, code and campaign — a code for one doesn't work on another.` },
+      { question: `Is Jaiho Rummy part of the same network as Jaiho 777 and Jaiho Play?`, answer: `Yes. It's one of eight Jaiho-branded titles tracked on this site, though each is a separate app with its own code and campaign — a code for one doesn't work on another.` },
       { question: `Which other Jaiho games currently have a usable code?`, answer: `Only Jaiho Slot, also marked "Checked" as of 5 July 2026. Jaiho Arcade's code has expired, Jaiho Spin's is unconfirmed, and Jaiho Win and Jaiho Play have no fixed code on file.` },
       { question: `Can I trust this code because it was "Checked" before?`, answer: `A past "Checked" status confirms it worked at that point in time, not that it still works today.` },
       { question: `Where can I see a live, current check instead of this archived one?`, answer: `The [promo-codes tracker](/promo-codes/) holds the live record; this article reflects the most recent dedicated review of Jaiho Rummy specifically.` },
