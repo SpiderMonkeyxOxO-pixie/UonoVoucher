@@ -125,6 +125,20 @@ async function main() {
 
       await browser.close();
     }
+
+    // Real "not found" page. nginx serves this file with a 404 status
+    // (error_page 404 /404.html) instead of falling back to the homepage with
+    // a 200, which search engines treat as a soft 404.
+    const browser = await chromium.launch();
+    const page = await browser.newPage();
+    await page.goto(BASE + '/__not-found__/', { waitUntil: 'load', timeout: 20000 });
+    await page.waitForSelector('h1:has-text("Page not found")', { timeout: 10000 });
+    const notFound = sanitizeHtml(await page.content())
+      .replace(/<link[^>]*rel="canonical"[^>]*>/, '')
+      .replace('</head>', '<meta name="robots" content="noindex"></head>');
+    writeFileSync(join(distDir, '404.html'), notFound);
+    await browser.close();
+    console.log('Wrote 404.html');
   } finally {
     killServer(server);
   }
