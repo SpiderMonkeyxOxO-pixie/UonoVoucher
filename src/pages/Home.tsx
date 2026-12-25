@@ -1,5 +1,6 @@
 import { Seo } from '../components/Seo';
 import { Hero } from '../components/Hero';
+import { UpcomingGameSection } from '../components/UpcomingGameSection';
 import { CategoryRibbon } from '../components/CategoryRibbon';
 import { GamesPreviewSection } from '../components/GamesPreviewSection';
 import { PromoCodeSection } from '../components/PromoCodeSection';
@@ -16,6 +17,12 @@ export function Home() {
         path="/"
       />
       <Hero />
+      <UpcomingGameSection
+        name="Glow Rummy"
+        image="/games/glow-rummy.webp"
+        releaseDate="2027-01-04T08:00:00+05:30"
+        releaseTimeLabel="8:00 AM IST"
+      />
       <PromoCodeSection />
       <CategoryRibbon />
       <GamesPreviewSection />
